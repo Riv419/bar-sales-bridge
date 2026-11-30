@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-11-30T08:39:20Z",
-  "generated_at_et": "2026-11-30 03:39:20 EST",
+  "generated_at_utc": "2026-11-30T16:15:46Z",
+  "generated_at_et": "2026-11-30 11:15:46 EST",
   "business_day": "2026-11-29",
   "business_day_start_et": "2026-11-29 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-11-29T09:00:00Z",
-  "window_end_utc": "2026-11-30T08:39:20Z",
+  "window_end_utc": "2026-11-30T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 220.9,
-      "tax_backout_base": 206.93,
-      "transaction_count": 13,
-      "completed_count": 13,
+      "net_sales": 273.5,
+      "tax_backout_base": 256.21,
+      "transaction_count": 15,
+      "completed_count": 15,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 28.3,
+      "tips": 38.9,
       "tax_collected": 0.0,
       "cash_total": 69.0,
-      "card_total": 151.9,
+      "card_total": 204.5,
       "discounts": [
         {
           "name": "Mug Club",
@@ -50,6 +50,13 @@
         }
       ],
       "line_items": [
+        {
+          "name": "Peppermint Patty Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 7.0,
+          "gross": 28.0
+        },
         {
           "name": "Hot Nut",
           "variation": "Regular",
@@ -86,6 +93,13 @@
           "gross": 18.0
         },
         {
+          "name": "Corona Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 10.0
+        },
+        {
           "name": "Kona Big Wave",
           "variation": "Regular",
           "category": "Draft Beer",
@@ -112,6 +126,13 @@
           "category": "Wine",
           "qty": 2.0,
           "gross": 10.0
+        },
+        {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
         },
         {
           "name": "Soda",
@@ -430,9 +451,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 983.35,
-    "transaction_count": 32,
-    "tips": 136.95,
+    "net_sales": 1035.95,
+    "transaction_count": 34,
+    "tips": 147.55,
     "open_tab_total": 90.0
   }
 }
