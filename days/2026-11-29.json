@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-11-30T01:56:00Z",
-  "generated_at_et": "2026-11-29 20:56:00 EST",
+  "generated_at_utc": "2026-11-30T08:39:20Z",
+  "generated_at_et": "2026-11-30 03:39:20 EST",
   "business_day": "2026-11-29",
   "business_day_start_et": "2026-11-29 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-11-29T09:00:00Z",
-  "window_end_utc": "2026-11-30T01:56:00Z",
+  "window_end_utc": "2026-11-30T08:39:20Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,21 +27,21 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 141.6,
-      "tax_backout_base": 132.65,
-      "transaction_count": 10,
-      "completed_count": 3,
-      "open_count": 7,
-      "open_tab_total": 72.6,
-      "tips": 0.0,
+      "net_sales": 220.9,
+      "tax_backout_base": 206.93,
+      "transaction_count": 13,
+      "completed_count": 13,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 28.3,
       "tax_collected": 0.0,
       "cash_total": 69.0,
-      "card_total": 90.0,
+      "card_total": 151.9,
       "discounts": [
         {
           "name": "Mug Club",
-          "amount": 2.0,
-          "count": 2
+          "amount": 4.0,
+          "count": 3
         },
         {
           "name": "Employee Discount",
@@ -51,11 +51,32 @@
       ],
       "line_items": [
         {
+          "name": "Hot Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 5.0,
+          "gross": 15.0
+        },
+        {
+          "name": "North High Christmas Clark Ale",
+          "variation": "Regular",
+          "category": null,
+          "qty": 4.0,
+          "gross": 28.0
+        },
+        {
           "name": "Busch Light",
           "variation": "Regular",
           "category": "Canned Beer",
           "qty": 4.0,
           "gross": 12.0
+        },
+        {
+          "name": "Chips",
+          "variation": "Regular",
+          "category": "Snacks",
+          "qty": 3.0,
+          "gross": 6.0
         },
         {
           "name": "Bartons natural Vodka (Well)",
@@ -65,11 +86,18 @@
           "gross": 18.0
         },
         {
-          "name": "Chips",
+          "name": "Kona Big Wave",
           "variation": "Regular",
-          "category": "Snacks",
-          "qty": 3.0,
-          "gross": 6.0
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Breck Christmas Ale",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 14.0
         },
         {
           "name": "Maine Beer Company Lunch IPA",
@@ -86,37 +114,9 @@
           "gross": 10.0
         },
         {
-          "name": "Hot Nut",
+          "name": "Soda",
           "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Breck Christmas Ale",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Espolon Blanco",
-          "variation": "Regular",
-          "category": "Tequila",
-          "qty": 1.0,
-          "gross": 9.0
-        },
-        {
-          "name": "Big Nut",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Red Bull",
-          "variation": "Regular",
-          "category": "Canned Drinks",
+          "category": "Beverages",
           "qty": 1.0,
           "gross": 3.0
         },
@@ -128,25 +128,11 @@
           "gross": 5.0
         },
         {
-          "name": "Soda",
+          "name": "Red Bull",
           "variation": "Regular",
-          "category": "Beverages",
+          "category": "Canned Drinks",
           "qty": 1.0,
           "gross": 3.0
-        },
-        {
-          "name": "North High Christmas Clark Ale",
-          "variation": "Regular",
-          "category": null,
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Kona Big Wave",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 6.0
         },
         {
           "name": "Orange Creamsicle",
@@ -161,6 +147,41 @@
           "category": "Specialty Drinks",
           "qty": 1.0,
           "gross": 10.0
+        },
+        {
+          "name": "Sapporo Premium",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Surfside Ice Tea & Vodka",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Labatt Non-Alcoholic",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Espolon Blanco",
+          "variation": "Regular",
+          "category": "Tequila",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Big Nut",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
+          "gross": 6.0
         }
       ],
       "custom_amount_items": []
@@ -409,9 +430,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 904.05,
-    "transaction_count": 29,
-    "tips": 108.65,
-    "open_tab_total": 162.6
+    "net_sales": 983.35,
+    "transaction_count": 32,
+    "tips": 136.95,
+    "open_tab_total": 90.0
   }
 }

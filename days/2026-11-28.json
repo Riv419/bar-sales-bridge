@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-30T01:56:00Z",
-  "generated_at_et": "2026-11-29 20:56:00 EST",
+  "generated_at_utc": "2026-11-30T08:39:20Z",
+  "generated_at_et": "2026-11-30 03:39:20 EST",
   "business_day": "2026-11-28",
   "business_day_start_et": "2026-11-28 04:00 EST",
   "is_final": true,
@@ -27,21 +27,21 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 2250.15,
-      "tax_backout_base": 2107.87,
-      "transaction_count": 105,
+      "net_sales": 2199.15,
+      "tax_backout_base": 2060.09,
+      "transaction_count": 102,
       "completed_count": 90,
-      "open_count": 15,
-      "open_tab_total": 421.0,
+      "open_count": 12,
+      "open_tab_total": 370.0,
       "tips": 280.95,
       "tax_collected": 0.0,
       "cash_total": 411.0,
-      "card_total": 1937.2,
+      "card_total": 1875.3,
       "discounts": [
         {
           "name": "Mug Club",
-          "amount": 6.0,
-          "count": 4
+          "amount": 4.0,
+          "count": 3
         },
         {
           "name": "Employee Discount",
@@ -54,8 +54,8 @@
           "name": "Hot Nut",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 129.0,
-          "gross": 387.0
+          "qty": 126.0,
+          "gross": 378.0
         },
         {
           "name": "Peppermint Patty Nut",
@@ -93,13 +93,6 @@
           "gross": 33.0
         },
         {
-          "name": "Kona Big Wave",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 10.0,
-          "gross": 60.0
-        },
-        {
           "name": "Bud Light Bottle",
           "variation": "Regular",
           "category": "Bottled Beer",
@@ -107,18 +100,18 @@
           "gross": 40.0
         },
         {
+          "name": "Kona Big Wave",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 9.0,
+          "gross": 54.0
+        },
+        {
           "name": "Miller Lite Can",
           "variation": "Regular",
           "category": "Canned Beer",
           "qty": 9.0,
           "gross": 36.0
-        },
-        {
-          "name": "North High Christmas Clark Ale",
-          "variation": "Regular",
-          "category": null,
-          "qty": 8.0,
-          "gross": 56.0
         },
         {
           "name": "Lemon Shake Up",
@@ -133,6 +126,13 @@
           "category": "Liquor",
           "qty": 6.0,
           "gross": 42.0
+        },
+        {
+          "name": "North High Christmas Clark Ale",
+          "variation": "Regular",
+          "category": null,
+          "qty": 5.0,
+          "gross": 35.0
         },
         {
           "name": "Espolon Blanco",
@@ -182,13 +182,6 @@
           "category": "Canned Beer",
           "qty": 4.0,
           "gross": 20.0
-        },
-        {
-          "name": "Surfside Ice Tea & Vodka",
-          "variation": "Regular",
-          "category": "Canned Drinks",
-          "qty": 4.0,
-          "gross": 24.0
         },
         {
           "name": "Cucumber Smash",
@@ -252,6 +245,13 @@
           "category": "Liquor",
           "qty": 3.0,
           "gross": 24.0
+        },
+        {
+          "name": "Surfside Ice Tea & Vodka",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 3.0,
+          "gross": 18.0
         },
         {
           "name": "Long Drink Sugar Free",
@@ -602,20 +602,6 @@
           "category": "Seltzers",
           "qty": 1.0,
           "gross": 7.0
-        },
-        {
-          "name": "Sapporo Premium",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Labatt Non-Alcoholic",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 4.0
         }
       ],
       "custom_amount_items": []
@@ -795,9 +781,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 2727.15,
-    "transaction_count": 121,
+    "net_sales": 2676.15,
+    "transaction_count": 118,
     "tips": 280.95,
-    "open_tab_total": 803.0
+    "open_tab_total": 752.0
   }
 }
