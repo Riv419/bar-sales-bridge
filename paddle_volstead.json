@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-01T09:23:42Z",
-  "generated_at_et": "2026-12-01 04:23:42 EST",
+  "generated_at_utc": "2026-12-01T16:14:45Z",
+  "generated_at_et": "2026-12-01 11:14:45 EST",
   "business_day": "2026-12-01",
   "business_day_start_et": "2026-12-01 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-01T09:00:00Z",
-  "window_end_utc": "2026-12-01T09:23:42Z",
+  "window_end_utc": "2026-12-01T16:14:45Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -44,26 +44,34 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 0.0,
-      "tax_backout_base": 0.0,
-      "transaction_count": 0,
-      "completed_count": 0,
+      "net_sales": 16.1,
+      "tax_backout_base": 15.08,
+      "transaction_count": 1,
+      "completed_count": 1,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 0.0,
+      "tips": 2.1,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 0.0,
+      "card_total": 16.1,
       "discounts": [],
-      "line_items": [],
+      "line_items": [
+        {
+          "name": "Pain Killer",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 14.0
+        }
+      ],
       "custom_amount_items": []
     }
   },
   "errors": [],
   "combined": {
-    "net_sales": 0.0,
-    "transaction_count": 0,
-    "tips": 0.0,
+    "net_sales": 16.1,
+    "transaction_count": 1,
+    "tips": 2.1,
     "open_tab_total": 0.0
   }
 }
