@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-01T23:15:26Z",
-  "generated_at_et": "2026-12-01 18:15:26 EST",
+  "generated_at_utc": "2026-12-01T23:58:51Z",
+  "generated_at_et": "2026-12-01 18:58:51 EST",
   "business_day": "2026-12-01",
   "business_day_start_et": "2026-12-01 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-01T09:00:00Z",
-  "window_end_utc": "2026-12-01T23:15:26Z",
+  "window_end_utc": "2026-12-01T23:58:51Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,12 +27,12 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 240.6,
-      "tax_backout_base": 225.39,
+      "net_sales": 289.6,
+      "tax_backout_base": 271.29,
       "transaction_count": 8,
       "completed_count": 1,
       "open_count": 7,
-      "open_tab_total": 213.6,
+      "open_tab_total": 262.6,
       "tips": 0.0,
       "tax_collected": 0.0,
       "cash_total": 27.0,
@@ -65,18 +65,18 @@
           "gross": 48.0
         },
         {
+          "name": "Jameson",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 6.0,
+          "gross": 48.0
+        },
+        {
           "name": "Lemon Shake Up",
           "variation": "Regular",
           "category": "Specialty Drinks",
           "qty": 3.0,
           "gross": 27.0
-        },
-        {
-          "name": "Jameson",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 3.0,
-          "gross": 24.0
         },
         {
           "name": "Carolans Irish Cream",
@@ -91,6 +91,27 @@
           "category": "Liquor",
           "qty": 2.0,
           "gross": 14.0
+        },
+        {
+          "name": "Kona Big Wave",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Old Style",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Hamm\u2019s",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 6.0
         },
         {
           "name": "Premium Liquor",
@@ -135,18 +156,18 @@
           "gross": 9.0
         },
         {
-          "name": "Hamm\u2019s",
+          "name": "Budweiser Bottle",
           "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 3.0
-        },
-        {
-          "name": "Old Style",
-          "variation": "Regular",
-          "category": "Canned Beer",
+          "category": "Bottled Beer",
           "qty": 1.0,
           "gross": 4.0
+        },
+        {
+          "name": "Chips",
+          "variation": "Regular",
+          "category": "Snacks",
+          "qty": 1.0,
+          "gross": 2.0
         },
         {
           "name": "Sapporo Premium",
@@ -200,9 +221,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 256.7,
+    "net_sales": 305.7,
     "transaction_count": 9,
     "tips": 2.1,
-    "open_tab_total": 213.6
+    "open_tab_total": 262.6
   }
 }
