@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-01T23:58:51Z",
-  "generated_at_et": "2026-12-01 18:58:51 EST",
+  "generated_at_utc": "2026-12-02T16:10:40Z",
+  "generated_at_et": "2026-12-02 11:10:40 EST",
   "business_day": "2026-12-01",
   "business_day_start_et": "2026-12-01 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-01T09:00:00Z",
-  "window_end_utc": "2026-12-01T23:58:51Z",
+  "window_end_utc": "2026-12-02T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 289.6,
-      "tax_backout_base": 271.29,
-      "transaction_count": 8,
-      "completed_count": 1,
-      "open_count": 7,
-      "open_tab_total": 262.6,
-      "tips": 0.0,
+      "net_sales": 537.92,
+      "tax_backout_base": 503.91,
+      "transaction_count": 15,
+      "completed_count": 15,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 58.92,
       "tax_collected": 0.0,
-      "cash_total": 27.0,
-      "card_total": 180.52,
+      "cash_total": 150.0,
+      "card_total": 387.92,
       "discounts": [
         {
           "name": "HH Auto $2 Off",
@@ -46,7 +46,7 @@
         {
           "name": "Employee Discount",
           "amount": 0.0,
-          "count": 1
+          "count": 2
         }
       ],
       "line_items": [
@@ -54,8 +54,8 @@
           "name": "Hot Nut",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 12.0,
-          "gross": 36.0
+          "qty": 16.0,
+          "gross": 48.0
         },
         {
           "name": "Captain Morgan",
@@ -68,64 +68,50 @@
           "name": "Jameson",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 6.0,
-          "gross": 48.0
-        },
-        {
-          "name": "Lemon Shake Up",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 3.0,
-          "gross": 27.0
-        },
-        {
-          "name": "Carolans Irish Cream",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 14.0
+          "qty": 7.0,
+          "gross": 56.0
         },
         {
           "name": "Breck Christmas Ale",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 2.0,
-          "gross": 14.0
+          "qty": 4.0,
+          "gross": 28.0
+        },
+        {
+          "name": "Lemon Shake Up",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 4.0,
+          "gross": 36.0
+        },
+        {
+          "name": "Crown Royal Peach",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 4.0,
+          "gross": 36.0
         },
         {
           "name": "Kona Big Wave",
           "variation": "Regular",
           "category": "Draft Beer",
-          "qty": 2.0,
-          "gross": 12.0
+          "qty": 3.0,
+          "gross": 18.0
         },
         {
           "name": "Old Style",
           "variation": "Regular",
           "category": "Canned Beer",
-          "qty": 2.0,
-          "gross": 8.0
+          "qty": 3.0,
+          "gross": 12.0
         },
         {
           "name": "Hamm\u2019s",
           "variation": "Regular",
           "category": "Canned Beer",
-          "qty": 2.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Premium Liquor",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 8.0
-        },
-        {
-          "name": "Bud Light Bottle",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 2.0,
-          "gross": 8.0
+          "qty": 3.0,
+          "gross": 9.0
         },
         {
           "name": "Paddle Paloma",
@@ -142,6 +128,139 @@
           "gross": 18.0
         },
         {
+          "name": "Premium Liquor",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Long Drink Citrus",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Busch Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Bud Light Bottle",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 2.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Carolans Irish Cream",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Half Beer",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 3.0
+        },
+        {
+          "name": "Budweiser Bottle",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Corona Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Sapporo Premium",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Chips",
+          "variation": "Regular",
+          "category": "Snacks",
+          "qty": 1.0,
+          "gross": 2.0
+        },
+        {
+          "name": "Knob Creek Bourbon",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Caribou Crossing",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 20.0
+        },
+        {
+          "name": "Ghost Tree",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Great Lakes Barrel Aged Christmas Ale",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Jack Daniels",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Surfside Strawberry",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Bota Box Pinot Grigio",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Buffalo Trace",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Jim Beam",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
           "name": "Bartons natural Vodka (Well)",
           "variation": "Regular",
           "category": "Vodka",
@@ -154,41 +273,6 @@
           "category": "Tequila",
           "qty": 1.0,
           "gross": 9.0
-        },
-        {
-          "name": "Budweiser Bottle",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Chips",
-          "variation": "Regular",
-          "category": "Snacks",
-          "qty": 1.0,
-          "gross": 2.0
-        },
-        {
-          "name": "Sapporo Premium",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Jim Beam",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Half Beer",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 3.0
         }
       ],
       "custom_amount_items": []
@@ -221,9 +305,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 305.7,
-    "transaction_count": 9,
-    "tips": 2.1,
-    "open_tab_total": 262.6
+    "net_sales": 554.02,
+    "transaction_count": 16,
+    "tips": 61.02,
+    "open_tab_total": 0.0
   }
 }
