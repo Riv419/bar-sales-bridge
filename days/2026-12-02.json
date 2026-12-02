@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-02T16:10:40Z",
-  "generated_at_et": "2026-12-02 11:10:40 EST",
+  "generated_at_utc": "2026-12-02T21:41:35Z",
+  "generated_at_et": "2026-12-02 16:41:35 EST",
   "business_day": "2026-12-02",
   "business_day_start_et": "2026-12-02 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-02T09:00:00Z",
-  "window_end_utc": "2026-12-02T16:10:40Z",
+  "window_end_utc": "2026-12-02T21:41:35Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,18 +27,33 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 0.0,
-      "tax_backout_base": 0.0,
-      "transaction_count": 0,
-      "completed_count": 0,
+      "net_sales": 16.0,
+      "tax_backout_base": 14.99,
+      "transaction_count": 2,
+      "completed_count": 2,
       "open_count": 0,
       "open_tab_total": 0.0,
       "tips": 0.0,
       "tax_collected": 0.0,
-      "cash_total": 0.0,
+      "cash_total": 16.0,
       "card_total": 0.0,
       "discounts": [],
-      "line_items": [],
+      "line_items": [
+        {
+          "name": "Pabst Blue Ribbon",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 8.0
+        },
+        {
+          "name": "The Federalist Honest Red Blend",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 8.0
+        }
+      ],
       "custom_amount_items": []
     },
     "volstead": {
@@ -111,8 +126,8 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 194.3,
-    "transaction_count": 9,
+    "net_sales": 210.3,
+    "transaction_count": 11,
     "tips": 60.3,
     "open_tab_total": 0.0
   }
