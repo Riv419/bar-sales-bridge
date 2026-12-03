@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-03T05:13:27Z",
-  "generated_at_et": "2026-12-03 00:13:27 EST",
+  "generated_at_utc": "2026-12-03T20:33:19Z",
+  "generated_at_et": "2026-12-03 15:33:19 EST",
   "business_day": "2026-12-02",
   "business_day_start_et": "2026-12-02 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-02T09:00:00Z",
-  "window_end_utc": "2026-12-03T05:13:27Z",
+  "window_end_utc": "2026-12-03T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,21 +27,21 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 400.0,
-      "tax_backout_base": 374.71,
-      "transaction_count": 27,
-      "completed_count": 14,
-      "open_count": 13,
-      "open_tab_total": 247.0,
-      "tips": 0.0,
+      "net_sales": 446.05,
+      "tax_backout_base": 417.85,
+      "transaction_count": 26,
+      "completed_count": 26,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 79.05,
       "tax_collected": 0.0,
       "cash_total": 153.0,
-      "card_total": 332.65,
+      "card_total": 293.05,
       "discounts": [
         {
           "name": "HH Auto $2 Off",
-          "amount": 4.0,
-          "count": 2
+          "amount": 2.0,
+          "count": 1
         },
         {
           "name": "Mug Club",
@@ -84,16 +84,16 @@
           "gross": 32.0
         },
         {
-          "name": "GTB Aloha Ohio",
+          "name": "Corona Light",
           "variation": "Regular",
-          "category": null,
-          "qty": 3.0,
-          "gross": 21.0
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 10.0
         },
         {
-          "name": "Big Nut",
+          "name": "Superlyte Blue",
           "variation": "Regular",
-          "category": "Specialty Drinks",
+          "category": "Seltzers",
           "qty": 2.0,
           "gross": 12.0
         },
@@ -101,6 +101,27 @@
           "name": "Superlyte Orange",
           "variation": "Regular",
           "category": "Seltzers",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Monkey 47",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 30.0
+        },
+        {
+          "name": "Grapefruit Squeeze",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 2.0,
+          "gross": 20.0
+        },
+        {
+          "name": "Big Nut",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
           "qty": 2.0,
           "gross": 12.0
         },
@@ -133,38 +154,66 @@
           "gross": 8.0
         },
         {
-          "name": "Superlyte Blue",
+          "name": "GTB Aloha Ohio",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Long Drink Cranberry",
           "variation": "Regular",
           "category": "Seltzers",
-          "qty": 2.0,
-          "gross": 12.0
+          "qty": 1.0,
+          "gross": 6.0
         },
         {
-          "name": "Grapefruit Squeeze",
+          "name": "High Noon - Peach",
           "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 2.0,
-          "gross": 20.0
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 7.0
         },
         {
-          "name": "Monkey 47",
+          "name": "Pacifico",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Coors Banquet",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Sapporo Premium",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Benchmark Egg Nog",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 2.0,
-          "gross": 30.0
+          "qty": 1.0,
+          "gross": 5.0
         },
         {
-          "name": "Breck Christmas Ale",
+          "name": "Bota Box Pinot Grigio",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Espolon Reposado",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 2.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Corona Light",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 2.0,
+          "qty": 1.0,
           "gross": 10.0
         },
         {
@@ -215,69 +264,6 @@
           "category": "Wine",
           "qty": 1.0,
           "gross": 8.0
-        },
-        {
-          "name": "Benchmark Egg Nog",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Bota Box Pinot Grigio",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Sapporo Premium",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Long Drink Cranberry",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Fatheads Headhunter",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Coors Banquet",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Espolon Reposado",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 10.0
-        },
-        {
-          "name": "High Noon - Peach",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Pacifico",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 5.0
         }
       ],
       "custom_amount_items": [
@@ -406,9 +392,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 670.3,
-    "transaction_count": 38,
-    "tips": 60.3,
-    "open_tab_total": 323.0
+    "net_sales": 716.35,
+    "transaction_count": 37,
+    "tips": 139.35,
+    "open_tab_total": 76.0
   }
 }
