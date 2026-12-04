@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-03T20:33:19Z",
-  "generated_at_et": "2026-12-03 15:33:19 EST",
+  "generated_at_utc": "2026-12-04T01:11:36Z",
+  "generated_at_et": "2026-12-03 20:11:36 EST",
   "business_day": "2026-12-03",
   "business_day_start_et": "2026-12-03 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-03T09:00:00Z",
-  "window_end_utc": "2026-12-03T20:33:19Z",
+  "window_end_utc": "2026-12-04T01:11:36Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,24 +27,87 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 39.6,
-      "tax_backout_base": 37.1,
-      "transaction_count": 1,
-      "completed_count": 1,
-      "open_count": 0,
-      "open_tab_total": 0.0,
+      "net_sales": 351.6,
+      "tax_backout_base": 329.37,
+      "transaction_count": 15,
+      "completed_count": 8,
+      "open_count": 7,
+      "open_tab_total": 153.0,
       "tips": 6.6,
       "tax_collected": 0.0,
-      "cash_total": 0.0,
-      "card_total": 39.6,
+      "cash_total": 159.0,
+      "card_total": 139.7,
       "discounts": [
         {
           "name": "HH Auto $2 Off",
-          "amount": 2.0,
-          "count": 1
+          "amount": 8.0,
+          "count": 4
         }
       ],
       "line_items": [
+        {
+          "name": "Espolon Reposado",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 7.0,
+          "gross": 70.0
+        },
+        {
+          "name": "Hot Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 5.0,
+          "gross": 15.0
+        },
+        {
+          "name": "Great Lakes Barrel Aged Christmas Ale",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 3.0,
+          "gross": 24.0
+        },
+        {
+          "name": "Bota Box Pinot Grigio",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 3.0,
+          "gross": 15.0
+        },
+        {
+          "name": "GTB Aloha Ohio",
+          "variation": "Regular",
+          "category": null,
+          "qty": 3.0,
+          "gross": 21.0
+        },
+        {
+          "name": "Allagash Ski House",
+          "variation": "Regular",
+          "category": null,
+          "qty": 3.0,
+          "gross": 21.0
+        },
+        {
+          "name": "Captain Morgan",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 3.0,
+          "gross": 18.0
+        },
+        {
+          "name": "Bartons natural Vodka (Well)",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Fatheads Headhunter",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 14.0
+        },
         {
           "name": "Breck Christmas Ale",
           "variation": "Regular",
@@ -53,18 +116,123 @@
           "gross": 14.0
         },
         {
-          "name": "GTB Aloha Ohio",
+          "name": "Corona Light",
           "variation": "Regular",
-          "category": null,
+          "category": "Canned Beer",
           "qty": 2.0,
-          "gross": 14.0
+          "gross": 10.0
         },
         {
-          "name": "Fatheads Headhunter",
+          "name": "Long Drink Cranberry",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Long Drink Sugar Free",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Carib Beer",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Busch Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 3.0
+        },
+        {
+          "name": "North High Christmas Clark Ale",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Presidente",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Espolon Blanco",
+          "variation": "Regular",
+          "category": "Tequila",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Jackie O's Sea Foam",
           "variation": "Regular",
           "category": "Draft Beer",
           "qty": 1.0,
-          "gross": 7.0
+          "gross": 6.0
+        },
+        {
+          "name": "Great Lakes Midwest IPA",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Old Style",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Kona Big Wave",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Coors Banquet",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "New Amsterdam Gin (Well)",
+          "variation": "Regular",
+          "category": "Gin",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Bulleit Bourbon",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Cucumber Smash",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Bourbonade",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 14.0
         }
       ],
       "custom_amount_items": []
@@ -72,26 +240,76 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 0.0,
-      "tax_backout_base": 0.0,
-      "transaction_count": 0,
-      "completed_count": 0,
-      "open_count": 0,
-      "open_tab_total": 0.0,
+      "net_sales": 167.0,
+      "tax_backout_base": 156.44,
+      "transaction_count": 7,
+      "completed_count": 4,
+      "open_count": 3,
+      "open_tab_total": 84.0,
       "tips": 0.0,
       "tax_collected": 0.0,
-      "cash_total": 0.0,
-      "card_total": 0.0,
+      "cash_total": 83.0,
+      "card_total": 109.0,
       "discounts": [],
-      "line_items": [],
+      "line_items": [
+        {
+          "name": "Paulaner",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 4.0,
+          "gross": 20.0
+        },
+        {
+          "name": "Singapore Sling",
+          "variation": "Regular",
+          "category": "Gin",
+          "qty": 3.0,
+          "gross": 45.0
+        },
+        {
+          "name": "Old Fashioned",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 3.0,
+          "gross": 36.0
+        },
+        {
+          "name": "French 76",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 3.0,
+          "gross": 36.0
+        },
+        {
+          "name": "Old Grand Dad",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Sazerac",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "French 75",
+          "variation": "Regular",
+          "category": "Gin",
+          "qty": 1.0,
+          "gross": 12.0
+        }
+      ],
       "custom_amount_items": []
     }
   },
   "errors": [],
   "combined": {
-    "net_sales": 39.6,
-    "transaction_count": 1,
+    "net_sales": 518.6,
+    "transaction_count": 22,
     "tips": 6.6,
-    "open_tab_total": 0.0
+    "open_tab_total": 237.0
   }
 }
