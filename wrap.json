@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-04T06:03:27Z",
-  "generated_at_et": "2026-12-04 01:03:27 EST",
+  "generated_at_utc": "2026-12-04T10:26:11Z",
+  "generated_at_et": "2026-12-04 05:26:11 EST",
   "business_day": "2026-12-03",
   "business_day_start_et": "2026-12-03 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-03T09:00:00Z",
-  "window_end_utc": "2026-12-04T06:03:27Z",
+  "window_end_utc": "2026-12-04T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 563.8,
-      "tax_backout_base": 528.15,
+      "net_sales": 643.9,
+      "tax_backout_base": 603.19,
       "transaction_count": 24,
-      "completed_count": 10,
-      "open_count": 14,
-      "open_tab_total": 294.2,
-      "tips": 6.6,
+      "completed_count": 24,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 86.7,
       "tax_collected": 0.0,
       "cash_total": 230.0,
       "card_total": 413.9,
@@ -56,13 +56,6 @@
       ],
       "line_items": [
         {
-          "name": "Espolon Reposado",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 7.0,
-          "gross": 70.0
-        },
-        {
           "name": "Peppermint Patty Nut",
           "variation": "Regular",
           "category": "Liquor",
@@ -70,11 +63,11 @@
           "gross": 28.0
         },
         {
-          "name": "Great Lakes Barrel Aged Christmas Ale",
+          "name": "Espolon Reposado",
           "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 6.0,
-          "gross": 48.0
+          "category": "Liquor",
+          "qty": 7.0,
+          "gross": 70.0
         },
         {
           "name": "Hot Nut",
@@ -91,11 +84,11 @@
           "gross": 42.0
         },
         {
-          "name": "Busch Light",
+          "name": "Great Lakes Barrel Aged Christmas Ale",
           "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 4.0,
-          "gross": 12.0
+          "category": "Draft Beer",
+          "qty": 6.0,
+          "gross": 48.0
         },
         {
           "name": "Long Drink Cranberry",
@@ -103,6 +96,34 @@
           "category": "Seltzers",
           "qty": 4.0,
           "gross": 24.0
+        },
+        {
+          "name": "Busch Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 4.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Captain Morgan",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 3.0,
+          "gross": 18.0
+        },
+        {
+          "name": "GTB Aloha Ohio",
+          "variation": "Regular",
+          "category": null,
+          "qty": 3.0,
+          "gross": 21.0
+        },
+        {
+          "name": "Old Style",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 3.0,
+          "gross": 12.0
         },
         {
           "name": "Michelob Ultra Can",
@@ -126,67 +147,11 @@
           "gross": 15.0
         },
         {
-          "name": "Old Style",
+          "name": "Corona Light",
           "variation": "Regular",
           "category": "Canned Beer",
-          "qty": 3.0,
-          "gross": 12.0
-        },
-        {
-          "name": "GTB Aloha Ohio",
-          "variation": "Regular",
-          "category": null,
-          "qty": 3.0,
-          "gross": 21.0
-        },
-        {
-          "name": "Captain Morgan",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 3.0,
-          "gross": 18.0
-        },
-        {
-          "name": "Corazon",
-          "variation": "Regular",
-          "category": "Liquor",
           "qty": 2.0,
-          "gross": 16.0
-        },
-        {
-          "name": "Bartons natural Vodka (Well)",
-          "variation": "Regular",
-          "category": "Vodka",
-          "qty": 2.0,
-          "gross": 12.0
-        },
-        {
-          "name": "Jackie O's Sea Foam",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 2.0,
-          "gross": 12.0
-        },
-        {
-          "name": "Fatheads Headhunter",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 2.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Breck Christmas Ale",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Surfside Strawberry",
-          "variation": "Regular",
-          "category": "Canned Drinks",
-          "qty": 2.0,
-          "gross": 12.0
+          "gross": 10.0
         },
         {
           "name": "Crown Royal Peach",
@@ -196,11 +161,11 @@
           "gross": 18.0
         },
         {
-          "name": "Corona Light",
+          "name": "Jackie O's Sea Foam",
           "variation": "Regular",
-          "category": "Canned Beer",
+          "category": "Draft Beer",
           "qty": 2.0,
-          "gross": 10.0
+          "gross": 12.0
         },
         {
           "name": "Long Drink Sugar Free",
@@ -217,67 +182,39 @@
           "gross": 12.0
         },
         {
-          "name": "North High Christmas Clark Ale",
-          "variation": "Regular",
-          "category": null,
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Presidente",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Espolon Blanco",
-          "variation": "Regular",
-          "category": "Tequila",
-          "qty": 1.0,
-          "gross": 9.0
-        },
-        {
-          "name": "Great Lakes Midwest IPA",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "High Noon - Grapefruit",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Surfside Lemonade & Vodka",
+          "name": "Surfside Strawberry",
           "variation": "Regular",
           "category": "Canned Drinks",
-          "qty": 1.0,
-          "gross": 6.0
+          "qty": 2.0,
+          "gross": 12.0
         },
         {
-          "name": "Coors Light Aluminum Bottle",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Crown Royal Blackberry",
+          "name": "Corazon",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 1.0,
-          "gross": 9.0
+          "qty": 2.0,
+          "gross": 16.0
         },
         {
-          "name": "Nog Nut",
+          "name": "Bartons natural Vodka (Well)",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Fatheads Headhunter",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Breck Christmas Ale",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 1.0,
-          "gross": 4.0
+          "qty": 2.0,
+          "gross": 14.0
         },
         {
           "name": "Kona Big Wave",
@@ -297,6 +234,27 @@
           "name": "Montucky Cold Snack",
           "variation": "Regular",
           "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "High Noon - Grapefruit",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Crown Royal Blackberry",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Nog Nut",
+          "variation": "Regular",
+          "category": "Liquor",
           "qty": 1.0,
           "gross": 4.0
         },
@@ -327,6 +285,48 @@
           "category": "Bourbon",
           "qty": 1.0,
           "gross": 14.0
+        },
+        {
+          "name": "Surfside Lemonade & Vodka",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Coors Light Aluminum Bottle",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "North High Christmas Clark Ale",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Presidente",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Espolon Blanco",
+          "variation": "Regular",
+          "category": "Tequila",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Great Lakes Midwest IPA",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 6.0
         }
       ],
       "custom_amount_items": []
@@ -457,9 +457,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 1035.8,
+    "net_sales": 1115.9,
     "transaction_count": 35,
-    "tips": 6.6,
-    "open_tab_total": 643.2
+    "tips": 86.7,
+    "open_tab_total": 349.0
   }
 }
