@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-06T13:59:46Z",
-  "generated_at_et": "2026-12-06 08:59:46 EST",
+  "generated_at_utc": "2026-12-06T14:30:01Z",
+  "generated_at_et": "2026-12-06 09:30:01 EST",
   "business_day": "2026-12-06",
   "business_day_start_et": "2026-12-06 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-06T09:00:00Z",
-  "window_end_utc": "2026-12-06T13:59:46Z",
+  "window_end_utc": "2026-12-06T14:30:01Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -44,16 +44,16 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 152.2,
-      "tax_backout_base": 142.58,
-      "transaction_count": 8,
-      "completed_count": 8,
+      "net_sales": 250.3,
+      "tax_backout_base": 234.47,
+      "transaction_count": 11,
+      "completed_count": 11,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 26.7,
+      "tips": 48.8,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 152.2,
+      "card_total": 250.3,
       "discounts": [
         {
           "name": "Murray",
@@ -66,8 +66,22 @@
           "name": "Paulaner",
           "variation": "Regular",
           "category": "Beer",
+          "qty": 4.0,
+          "gross": 20.0
+        },
+        {
+          "name": "Sazerac",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 3.0,
+          "gross": 36.0
+        },
+        {
+          "name": "Wise Woman",
+          "variation": "Regular",
+          "category": "Aperitifs / Low ABV",
           "qty": 2.0,
-          "gross": 10.0
+          "gross": 24.0
         },
         {
           "name": "Greyhound",
@@ -77,18 +91,25 @@
           "gross": 24.0
         },
         {
+          "name": "Barton Vodka",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Old Fashioned",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
           "name": "New Amsterdam Gin",
           "variation": "Regular",
           "category": "Gin",
           "qty": 1.0,
           "gross": 7.0
-        },
-        {
-          "name": "Sazerac",
-          "variation": "Regular",
-          "category": "Bourbon - Whiskey",
-          "qty": 1.0,
-          "gross": 12.0
         },
         {
           "name": "Woodford Reserve",
@@ -138,9 +159,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 152.2,
-    "transaction_count": 8,
-    "tips": 26.7,
+    "net_sales": 250.3,
+    "transaction_count": 11,
+    "tips": 48.8,
     "open_tab_total": 0.0
   }
 }
