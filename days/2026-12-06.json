@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-07T08:30:37Z",
-  "generated_at_et": "2026-12-07 03:30:37 EST",
+  "generated_at_utc": "2026-12-07T16:25:31Z",
+  "generated_at_et": "2026-12-07 11:25:31 EST",
   "business_day": "2026-12-06",
   "business_day_start_et": "2026-12-06 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-06T09:00:00Z",
-  "window_end_utc": "2026-12-07T08:30:37Z",
+  "window_end_utc": "2026-12-07T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 320.3,
-      "tax_backout_base": 300.05,
-      "transaction_count": 20,
-      "completed_count": 20,
+      "net_sales": 346.55,
+      "tax_backout_base": 324.64,
+      "transaction_count": 21,
+      "completed_count": 21,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 52.7,
+      "tips": 57.95,
       "tax_collected": 0.0,
       "cash_total": 62.0,
-      "card_total": 258.3,
+      "card_total": 284.55,
       "discounts": [
         {
           "name": "Mug Club",
@@ -56,6 +56,13 @@
           "category": "Liquor",
           "qty": 5.0,
           "gross": 15.0
+        },
+        {
+          "name": "Big Nut",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 4.0,
+          "gross": 24.0
         },
         {
           "name": "Yes Way Ros\u00e9",
@@ -79,18 +86,18 @@
           "gross": 27.0
         },
         {
-          "name": "Big Nut",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 3.0,
-          "gross": 18.0
-        },
-        {
           "name": "Troegs Blizzard of Hops IPA",
           "variation": "Regular",
           "category": null,
           "qty": 3.0,
           "gross": 21.0
+        },
+        {
+          "name": "Great Lakes Barrel Aged Christmas Ale",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 16.0
         },
         {
           "name": "The Federalist Honest Red Blend",
@@ -126,6 +133,13 @@
           "category": "Liquor",
           "qty": 2.0,
           "gross": 12.0
+        },
+        {
+          "name": "Jackie O's Sea Foam",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 7.0
         },
         {
           "name": "Long Drink Cranberry",
@@ -182,13 +196,6 @@
           "category": "Seltzers",
           "qty": 1.0,
           "gross": 6.0
-        },
-        {
-          "name": "Great Lakes Barrel Aged Christmas Ale",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 8.0
         },
         {
           "name": "Shot And Snack",
@@ -451,9 +458,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 1358.85,
-    "transaction_count": 52,
-    "tips": 204.75,
+    "net_sales": 1385.1,
+    "transaction_count": 53,
+    "tips": 210.0,
     "open_tab_total": 98.0
   }
 }
