@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-07T01:52:52Z",
-  "generated_at_et": "2026-12-06 20:52:52 EST",
+  "generated_at_utc": "2026-12-07T08:30:37Z",
+  "generated_at_et": "2026-12-07 03:30:37 EST",
   "business_day": "2026-12-06",
   "business_day_start_et": "2026-12-06 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-06T09:00:00Z",
-  "window_end_utc": "2026-12-07T01:52:52Z",
+  "window_end_utc": "2026-12-07T08:30:37Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 206.6,
-      "tax_backout_base": 193.54,
-      "transaction_count": 18,
-      "completed_count": 7,
-      "open_count": 11,
-      "open_tab_total": 144.6,
-      "tips": 0.0,
+      "net_sales": 320.3,
+      "tax_backout_base": 300.05,
+      "transaction_count": 20,
+      "completed_count": 20,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 52.7,
       "tax_collected": 0.0,
       "cash_total": 62.0,
-      "card_total": 184.6,
+      "card_total": 258.3,
       "discounts": [
         {
           "name": "Mug Club",
@@ -58,11 +58,32 @@
           "gross": 15.0
         },
         {
+          "name": "Yes Way Ros\u00e9",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 4.0,
+          "gross": 32.0
+        },
+        {
+          "name": "Corona Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 4.0,
+          "gross": 20.0
+        },
+        {
           "name": "Espolon Blanco",
           "variation": "Regular",
           "category": "Tequila",
           "qty": 3.0,
           "gross": 27.0
+        },
+        {
+          "name": "Big Nut",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 3.0,
+          "gross": 18.0
         },
         {
           "name": "Troegs Blizzard of Hops IPA",
@@ -72,11 +93,25 @@
           "gross": 21.0
         },
         {
-          "name": "Big Nut",
+          "name": "The Federalist Honest Red Blend",
           "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 3.0,
-          "gross": 18.0
+          "category": "Wine",
+          "qty": 2.0,
+          "gross": 16.0
+        },
+        {
+          "name": "Titos",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 8.0
         },
         {
           "name": "Bud Light Bottle",
@@ -93,49 +128,14 @@
           "gross": 12.0
         },
         {
-          "name": "Titos",
+          "name": "Long Drink Cranberry",
           "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 14.0
-        },
-        {
-          "name": "The Federalist Honest Red Blend",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 2.0,
-          "gross": 16.0
-        },
-        {
-          "name": "Yes Way Ros\u00e9",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 2.0,
-          "gross": 16.0
-        },
-        {
-          "name": "Great Lake Christmas Ale",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Great Lakes Barrel Aged Christmas Ale",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 8.0
-        },
-        {
-          "name": "Surfside Ice Tea & Vodka",
-          "variation": "Regular",
-          "category": "Canned Drinks",
+          "category": "Seltzers",
           "qty": 1.0,
           "gross": 6.0
         },
         {
-          "name": "White Claw - Black Cherry",
+          "name": "White Claw - Peach",
           "variation": "Regular",
           "category": "Seltzers",
           "qty": 1.0,
@@ -149,14 +149,21 @@
           "gross": 5.0
         },
         {
-          "name": "White Claw - Peach",
+          "name": "Chips",
           "variation": "Regular",
-          "category": "Seltzers",
+          "category": "Snacks",
+          "qty": 1.0,
+          "gross": 2.0
+        },
+        {
+          "name": "Surfside Ice Tea & Vodka",
+          "variation": "Regular",
+          "category": "Canned Drinks",
           "qty": 1.0,
           "gross": 6.0
         },
         {
-          "name": "Long Drink Cranberry",
+          "name": "White Claw - Black Cherry",
           "variation": "Regular",
           "category": "Seltzers",
           "qty": 1.0,
@@ -177,11 +184,32 @@
           "gross": 6.0
         },
         {
-          "name": "Chips",
+          "name": "Great Lakes Barrel Aged Christmas Ale",
           "variation": "Regular",
-          "category": "Snacks",
+          "category": "Draft Beer",
           "qty": 1.0,
-          "gross": 2.0
+          "gross": 8.0
+        },
+        {
+          "name": "Shot And Snack",
+          "variation": "Regular",
+          "category": "Specials",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "North High Christmas Clark Ale",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Great Lake Christmas Ale",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 7.0
         }
       ],
       "custom_amount_items": []
@@ -189,16 +217,16 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 913.05,
-      "tax_backout_base": 855.32,
-      "transaction_count": 28,
-      "completed_count": 25,
+      "net_sales": 1038.55,
+      "tax_backout_base": 972.88,
+      "transaction_count": 32,
+      "completed_count": 29,
       "open_count": 3,
       "open_tab_total": 98.0,
-      "tips": 129.55,
+      "tips": 152.05,
       "tax_collected": 0.0,
       "cash_total": 109.0,
-      "card_total": 824.55,
+      "card_total": 950.05,
       "discounts": [
         {
           "name": "Murray",
@@ -236,6 +264,20 @@
           "gross": 70.0
         },
         {
+          "name": "Sazerac",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 4.0,
+          "gross": 48.0
+        },
+        {
+          "name": "Great Lakes Cold Rush",
+          "variation": "Regular",
+          "category": null,
+          "qty": 4.0,
+          "gross": 20.0
+        },
+        {
           "name": "Greyhound",
           "variation": "Regular",
           "category": "Vodka",
@@ -248,6 +290,13 @@
           "category": "Rum",
           "qty": 4.0,
           "gross": 48.0
+        },
+        {
+          "name": "Volstead Bloody",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 3.0,
+          "gross": 36.0
         },
         {
           "name": "French 76",
@@ -278,11 +327,11 @@
           "gross": 42.0
         },
         {
-          "name": "Sazerac",
+          "name": "Lake Serpent",
           "variation": "Regular",
-          "category": "Bourbon - Whiskey",
-          "qty": 3.0,
-          "gross": 36.0
+          "category": "Modern Cocktails",
+          "qty": 2.0,
+          "gross": 28.0
         },
         {
           "name": "Stowe Away",
@@ -320,30 +369,30 @@
           "gross": 24.0
         },
         {
-          "name": "Volstead Bloody",
+          "name": "Margarita",
           "variation": "Regular",
-          "category": "Vodka",
+          "category": "Tequila",
           "qty": 1.0,
           "gross": 12.0
         },
         {
-          "name": "Great Lakes Cold Rush",
+          "name": "Roast N' Toast",
           "variation": "Regular",
-          "category": null,
+          "category": "Mules",
           "qty": 1.0,
-          "gross": 5.0
+          "gross": 12.0
+        },
+        {
+          "name": "Whiskey Sour",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 14.0
         },
         {
           "name": "Aviation",
           "variation": "Regular",
           "category": "Gin",
-          "qty": 1.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Lake Serpent",
-          "variation": "Regular",
-          "category": "Modern Cocktails",
           "qty": 1.0,
           "gross": 14.0
         },
@@ -402,9 +451,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 1119.65,
-    "transaction_count": 46,
-    "tips": 129.55,
-    "open_tab_total": 242.6
+    "net_sales": 1358.85,
+    "transaction_count": 52,
+    "tips": 204.75,
+    "open_tab_total": 98.0
   }
 }

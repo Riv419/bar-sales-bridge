@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T01:52:52Z",
-  "generated_at_et": "2026-12-06 20:52:52 EST",
+  "generated_at_utc": "2026-12-07T08:30:37Z",
+  "generated_at_et": "2026-12-07 03:30:37 EST",
   "business_day": "2026-12-05",
   "business_day_start_et": "2026-12-05 04:00 EST",
   "is_final": true,
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 1139.4,
-      "tax_backout_base": 1067.35,
-      "transaction_count": 51,
+      "net_sales": 1078.4,
+      "tax_backout_base": 1010.21,
+      "transaction_count": 49,
       "completed_count": 45,
-      "open_count": 6,
-      "open_tab_total": 176.0,
+      "open_count": 4,
+      "open_tab_total": 115.0,
       "tips": 165.4,
       "tax_collected": 0.0,
       "cash_total": 230.0,
-      "card_total": 947.9,
+      "card_total": 874.2,
       "discounts": [
         {
           "name": "Employee Discount",
@@ -65,13 +65,6 @@
           "category": "Liquor",
           "qty": 8.0,
           "gross": 56.0
-        },
-        {
-          "name": "Corona Light",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 8.0,
-          "gross": 40.0
         },
         {
           "name": "Nog Nut",
@@ -116,11 +109,11 @@
           "gross": 28.0
         },
         {
-          "name": "Michelob Ultra Can",
+          "name": "Corona Light",
           "variation": "Regular",
           "category": "Canned Beer",
           "qty": 4.0,
-          "gross": 16.0
+          "gross": 20.0
         },
         {
           "name": "Aperol",
@@ -228,6 +221,13 @@
           "gross": 14.0
         },
         {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 8.0
+        },
+        {
           "name": "Superlyte Blue",
           "variation": "Regular",
           "category": "Seltzers",
@@ -296,13 +296,6 @@
           "category": "Draft Beer",
           "qty": 2.0,
           "gross": 14.0
-        },
-        {
-          "name": "Yes Way Ros\u00e9",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 2.0,
-          "gross": 16.0
         },
         {
           "name": "Surfside Strawberry",
@@ -436,20 +429,6 @@
           "category": "Specialty Drinks",
           "qty": 1.0,
           "gross": 10.0
-        },
-        {
-          "name": "Shot And Snack",
-          "variation": "Regular",
-          "category": "Specials",
-          "qty": 1.0,
-          "gross": 10.0
-        },
-        {
-          "name": "North High Christmas Clark Ale",
-          "variation": "Regular",
-          "category": null,
-          "qty": 1.0,
-          "gross": 7.0
         }
       ],
       "custom_amount_items": []
@@ -457,16 +436,16 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 1899.6,
-      "tax_backout_base": 1779.48,
-      "transaction_count": 47,
+      "net_sales": 1796.6,
+      "tax_backout_base": 1683.0,
+      "transaction_count": 43,
       "completed_count": 10,
-      "open_count": 37,
-      "open_tab_total": 1343.5,
+      "open_count": 33,
+      "open_tab_total": 1240.5,
       "tips": 80.1,
       "tax_collected": 0.0,
       "cash_total": 61.0,
-      "card_total": 2098.38,
+      "card_total": 1972.88,
       "discounts": [],
       "line_items": [
         {
@@ -480,8 +459,8 @@
           "name": "Whiskey Sour",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
-          "qty": 15.0,
-          "gross": 210.0
+          "qty": 14.0,
+          "gross": 196.0
         },
         {
           "name": "Pain Killer",
@@ -561,13 +540,6 @@
           "gross": 60.0
         },
         {
-          "name": "Great Lakes Cold Rush",
-          "variation": "Regular",
-          "category": null,
-          "qty": 5.0,
-          "gross": 25.0
-        },
-        {
           "name": "Pacifico",
           "variation": "Regular",
           "category": null,
@@ -582,13 +554,6 @@
           "gross": 24.0
         },
         {
-          "name": "Lake Serpent",
-          "variation": "Regular",
-          "category": "Modern Cocktails",
-          "qty": 2.0,
-          "gross": 28.0
-        },
-        {
           "name": "Rand McNally\u2019s Remedy",
           "variation": "Regular",
           "category": "Specialty",
@@ -596,14 +561,14 @@
           "gross": 28.0
         },
         {
-          "name": "Brown Derby",
+          "name": "Great Lakes Cold Rush",
           "variation": "Regular",
-          "category": "Bourbon - Whiskey",
+          "category": null,
           "qty": 2.0,
-          "gross": 24.0
+          "gross": 10.0
         },
         {
-          "name": "Sazerac",
+          "name": "Brown Derby",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
           "qty": 2.0,
@@ -615,13 +580,6 @@
           "category": "Modern Cocktails",
           "qty": 2.0,
           "gross": 28.0
-        },
-        {
-          "name": "Margarita",
-          "variation": "Regular",
-          "category": "Tequila",
-          "qty": 2.0,
-          "gross": 24.0
         },
         {
           "name": "Penicillin",
@@ -638,11 +596,11 @@
           "gross": 20.0
         },
         {
-          "name": "Volstead Bloody",
+          "name": "Lake Serpent",
           "variation": "Regular",
-          "category": "Vodka",
-          "qty": 2.0,
-          "gross": 24.0
+          "category": "Modern Cocktails",
+          "qty": 1.0,
+          "gross": 14.0
         },
         {
           "name": "Lady Liberty",
@@ -708,6 +666,13 @@
           "gross": 16.0
         },
         {
+          "name": "Sazerac",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
           "name": "White Night",
           "variation": "Regular",
           "category": "Modern Cocktails",
@@ -736,6 +701,13 @@
           "gross": 14.0
         },
         {
+          "name": "Margarita",
+          "variation": "Regular",
+          "category": "Tequila",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
           "name": "Godfather",
           "variation": "Regular",
           "category": "Scotch",
@@ -762,13 +734,6 @@
           "category": "Gin",
           "qty": 1.0,
           "gross": 15.0
-        },
-        {
-          "name": "Roast N' Toast",
-          "variation": "Regular",
-          "category": "Mules",
-          "qty": 1.0,
-          "gross": 12.0
         }
       ],
       "custom_amount_items": []
@@ -776,9 +741,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 3039.0,
-    "transaction_count": 98,
+    "net_sales": 2875.0,
+    "transaction_count": 92,
     "tips": 245.5,
-    "open_tab_total": 1519.5
+    "open_tab_total": 1355.5
   }
 }
