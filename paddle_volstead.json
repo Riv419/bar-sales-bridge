@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-08T10:59:37Z",
-  "generated_at_et": "2026-12-08 05:59:37 EST",
+  "generated_at_utc": "2026-12-08T16:00:53Z",
+  "generated_at_et": "2026-12-08 11:00:53 EST",
   "business_day": "2026-12-08",
   "business_day_start_et": "2026-12-08 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-08T09:00:00Z",
-  "window_end_utc": "2026-12-08T10:59:37Z",
+  "window_end_utc": "2026-12-08T16:00:53Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -44,26 +44,41 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 0.0,
-      "tax_backout_base": 0.0,
-      "transaction_count": 0,
-      "completed_count": 0,
+      "net_sales": 89.7,
+      "tax_backout_base": 84.03,
+      "transaction_count": 2,
+      "completed_count": 2,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 0.0,
+      "tips": 15.7,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 0.0,
+      "card_total": 89.7,
       "discounts": [],
-      "line_items": [],
+      "line_items": [
+        {
+          "name": "Rand McNally\u2019s Remedy",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 4.0,
+          "gross": 56.0
+        },
+        {
+          "name": "Absinthe Drip",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 1.0,
+          "gross": 18.0
+        }
+      ],
       "custom_amount_items": []
     }
   },
   "errors": [],
   "combined": {
-    "net_sales": 0.0,
-    "transaction_count": 0,
-    "tips": 0.0,
+    "net_sales": 89.7,
+    "transaction_count": 2,
+    "tips": 15.7,
     "open_tab_total": 0.0
   }
 }
