@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-08T06:45:25Z",
-  "generated_at_et": "2026-12-08 01:45:25 EST",
+  "generated_at_utc": "2026-12-08T10:59:37Z",
+  "generated_at_et": "2026-12-08 05:59:37 EST",
   "business_day": "2026-12-07",
   "business_day_start_et": "2026-12-07 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-07T09:00:00Z",
-  "window_end_utc": "2026-12-08T06:45:25Z",
+  "window_end_utc": "2026-12-08T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 481.75,
-      "tax_backout_base": 451.29,
+      "net_sales": 540.75,
+      "tax_backout_base": 506.56,
       "transaction_count": 16,
-      "completed_count": 10,
-      "open_count": 6,
-      "open_tab_total": 224.2,
-      "tips": 20.55,
+      "completed_count": 16,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 79.55,
       "tax_collected": 0.0,
       "cash_total": 143.0,
       "card_total": 397.75,
@@ -58,13 +58,6 @@
           "gross": 60.0
         },
         {
-          "name": "Busch Light",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 4.0,
-          "gross": 12.0
-        },
-        {
           "name": "Titos",
           "variation": "Regular",
           "category": "Liquor",
@@ -72,11 +65,11 @@
           "gross": 28.0
         },
         {
-          "name": "Aperol",
+          "name": "Busch Light",
           "variation": "Regular",
-          "category": "Liquor",
+          "category": "Canned Beer",
           "qty": 4.0,
-          "gross": 28.0
+          "gross": 12.0
         },
         {
           "name": "Breck Christmas Ale",
@@ -93,11 +86,25 @@
           "gross": 24.0
         },
         {
+          "name": "Aperol",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 4.0,
+          "gross": 28.0
+        },
+        {
           "name": "Paddle Margarita",
           "variation": "Regular",
           "category": "Specialty Drinks",
           "qty": 3.0,
           "gross": 30.0
+        },
+        {
+          "name": "The Federalist Honest Red Blend",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 3.0,
+          "gross": 24.0
         },
         {
           "name": "Bartons natural Vodka (Well)",
@@ -114,11 +121,25 @@
           "gross": 27.0
         },
         {
-          "name": "The Federalist Honest Red Blend",
+          "name": "Espolon Reposado",
           "variation": "Regular",
-          "category": "Wine",
-          "qty": 3.0,
-          "gross": 24.0
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 20.0
+        },
+        {
+          "name": "Allagash Ski House",
+          "variation": "Regular",
+          "category": null,
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Great Lakes Barrel Aged Christmas Ale",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 16.0
         },
         {
           "name": "Bacardi Light",
@@ -142,13 +163,6 @@
           "gross": 2.0
         },
         {
-          "name": "Espolon Reposado",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 20.0
-        },
-        {
           "name": "Paddle Margarita",
           "variation": "strawberry Margarita",
           "category": "Specialty Drinks",
@@ -163,18 +177,60 @@
           "gross": 14.0
         },
         {
-          "name": "Allagash Ski House",
+          "name": "Nog Nut",
           "variation": "Regular",
-          "category": null,
-          "qty": 2.0,
-          "gross": 14.0
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 4.0
         },
         {
-          "name": "Great Lakes Barrel Aged Christmas Ale",
+          "name": "Malibu",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Miller Lite Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Ketel One",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Bota Box Pinot Grigio",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Superlyte Orange",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Kona Big Wave",
           "variation": "Regular",
           "category": "Draft Beer",
-          "qty": 2.0,
-          "gross": 16.0
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Mocktail",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
+          "gross": 5.0
         },
         {
           "name": "Big Nog Nut",
@@ -203,62 +259,6 @@
           "category": "Specialty Drinks",
           "qty": 1.0,
           "gross": 10.0
-        },
-        {
-          "name": "Ketel One",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 8.0
-        },
-        {
-          "name": "Bota Box Pinot Grigio",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Nog Nut",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Malibu",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Miller Lite Can",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Superlyte Orange",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Kona Big Wave",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Mocktail",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 5.0
         }
       ],
       "custom_amount_items": []
@@ -266,16 +266,16 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 1668.28,
-      "tax_backout_base": 1562.79,
-      "transaction_count": 42,
-      "completed_count": 35,
+      "net_sales": 1697.08,
+      "tax_backout_base": 1589.77,
+      "transaction_count": 43,
+      "completed_count": 36,
       "open_count": 7,
       "open_tab_total": 162.5,
-      "tips": 237.28,
+      "tips": 242.08,
       "tax_collected": 0.0,
       "cash_total": 28.0,
-      "card_total": 1688.78,
+      "card_total": 1717.58,
       "discounts": [
         {
           "name": "Employee Discount",
@@ -362,6 +362,13 @@
           "gross": 60.0
         },
         {
+          "name": "Brown Derby",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 4.0,
+          "gross": 48.0
+        },
+        {
           "name": "Pacifico",
           "variation": "Regular",
           "category": null,
@@ -369,9 +376,9 @@
           "gross": 20.0
         },
         {
-          "name": "Brown Derby",
+          "name": "Magic Moment",
           "variation": "Regular",
-          "category": "Bourbon - Whiskey",
+          "category": "Modern Cocktails",
           "qty": 3.0,
           "gross": 36.0
         },
@@ -388,13 +395,6 @@
           "category": null,
           "qty": 2.0,
           "gross": 10.0
-        },
-        {
-          "name": "Magic Moment",
-          "variation": "Regular",
-          "category": "Modern Cocktails",
-          "qty": 2.0,
-          "gross": 24.0
         },
         {
           "name": "French 76",
@@ -584,9 +584,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 2150.03,
-    "transaction_count": 58,
-    "tips": 257.83,
-    "open_tab_total": 386.7
+    "net_sales": 2237.83,
+    "transaction_count": 59,
+    "tips": 321.63,
+    "open_tab_total": 162.5
   }
 }
