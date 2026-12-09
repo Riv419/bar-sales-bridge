@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-09T04:49:03Z",
-  "generated_at_et": "2026-12-08 23:49:03 EST",
+  "generated_at_utc": "2026-12-09T11:39:12Z",
+  "generated_at_et": "2026-12-09 06:39:12 EST",
   "business_day": "2026-12-08",
   "business_day_start_et": "2026-12-08 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-08T09:00:00Z",
-  "window_end_utc": "2026-12-09T04:49:03Z",
+  "window_end_utc": "2026-12-09T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 504.0,
-      "tax_backout_base": 472.13,
+      "net_sales": 570.2,
+      "tax_backout_base": 534.15,
       "transaction_count": 20,
-      "completed_count": 6,
-      "open_count": 14,
-      "open_tab_total": 335.0,
-      "tips": 0.0,
+      "completed_count": 19,
+      "open_count": 1,
+      "open_tab_total": 68.0,
+      "tips": 66.2,
       "tax_collected": 0.0,
       "cash_total": 169.0,
       "card_total": 401.2,
@@ -70,13 +70,6 @@
           "gross": 36.0
         },
         {
-          "name": "Espolon Reposado",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 5.0,
-          "gross": 50.0
-        },
-        {
           "name": "Bartons natural Vodka (Well)",
           "variation": "Regular",
           "category": "Vodka",
@@ -84,11 +77,11 @@
           "gross": 30.0
         },
         {
-          "name": "Troegs Blizzard of Hops IPA",
+          "name": "Espolon Reposado",
           "variation": "Regular",
-          "category": null,
-          "qty": 4.0,
-          "gross": 28.0
+          "category": "Liquor",
+          "qty": 5.0,
+          "gross": 50.0
         },
         {
           "name": "Fatheads Headhunter",
@@ -98,25 +91,11 @@
           "gross": 28.0
         },
         {
-          "name": "Busch Light",
+          "name": "Troegs Blizzard of Hops IPA",
           "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 3.0,
-          "gross": 9.0
-        },
-        {
-          "name": "Old Style",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 3.0,
-          "gross": 12.0
-        },
-        {
-          "name": "Jameson",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 3.0,
-          "gross": 24.0
+          "category": null,
+          "qty": 4.0,
+          "gross": 28.0
         },
         {
           "name": "Cucumber Smash",
@@ -126,11 +105,67 @@
           "gross": 30.0
         },
         {
+          "name": "Old Style",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 3.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Busch Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 3.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Jameson",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 3.0,
+          "gross": 24.0
+        },
+        {
+          "name": "Long Drink Sugar Free",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Coors Light Aluminum Bottle",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Surfside Ice Tea & Vodka",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Jackie O's Sea Foam",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
           "name": "Kona Big Wave",
           "variation": "Regular",
           "category": "Draft Beer",
           "qty": 2.0,
           "gross": 12.0
+        },
+        {
+          "name": "Moosehead",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 2.0,
+          "gross": 10.0
         },
         {
           "name": "Bota Box Pinot Grigio",
@@ -154,27 +189,6 @@
           "gross": 14.0
         },
         {
-          "name": "Long Drink Sugar Free",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 2.0,
-          "gross": 12.0
-        },
-        {
-          "name": "Moosehead",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 2.0,
-          "gross": 10.0
-        },
-        {
-          "name": "Surfside Ice Tea & Vodka",
-          "variation": "Regular",
-          "category": "Canned Drinks",
-          "qty": 2.0,
-          "gross": 12.0
-        },
-        {
           "name": "Lemon Shake Up",
           "variation": "Regular",
           "category": "Specialty Drinks",
@@ -182,18 +196,39 @@
           "gross": 18.0
         },
         {
-          "name": "Coors Light Aluminum Bottle",
+          "name": "Breck Christmas Ale",
           "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 2.0,
-          "gross": 10.0
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 7.0
         },
         {
-          "name": "Jackie O's Sea Foam",
+          "name": "Big Nut",
           "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 2.0,
-          "gross": 14.0
+          "category": "Specialty Drinks",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "The Federalist Honest Red Blend",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Fireball",
+          "variation": "Regular",
+          "category": "Whiskey",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
         },
         {
           "name": "Great Lake Christmas Ale",
@@ -224,34 +259,6 @@
           "gross": 8.0
         },
         {
-          "name": "Michelob Ultra Can",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "The Federalist Honest Red Blend",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 1.0,
-          "gross": 8.0
-        },
-        {
-          "name": "Fireball",
-          "variation": "Regular",
-          "category": "Whiskey",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Big Nut",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
           "name": "Premium Liquor",
           "variation": "Regular",
           "category": "Liquor",
@@ -264,13 +271,6 @@
           "category": "Canned Beer",
           "qty": 1.0,
           "gross": 4.0
-        },
-        {
-          "name": "Breck Christmas Ale",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 7.0
         }
       ],
       "custom_amount_items": []
@@ -310,9 +310,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 593.7,
+    "net_sales": 659.9,
     "transaction_count": 22,
-    "tips": 15.7,
-    "open_tab_total": 335.0
+    "tips": 81.9,
+    "open_tab_total": 68.0
   }
 }
