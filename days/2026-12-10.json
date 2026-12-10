@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-10T14:34:05Z",
-  "generated_at_et": "2026-12-10 09:34:05 EST",
+  "generated_at_utc": "2026-12-10T20:21:04Z",
+  "generated_at_et": "2026-12-10 15:21:04 EST",
   "business_day": "2026-12-10",
   "business_day_start_et": "2026-12-10 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-10T09:00:00Z",
-  "window_end_utc": "2026-12-10T14:34:05Z",
+  "window_end_utc": "2026-12-10T20:21:04Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 68.0,
-      "tax_backout_base": 63.7,
-      "transaction_count": 1,
+      "net_sales": 80.0,
+      "tax_backout_base": 74.94,
+      "transaction_count": 2,
       "completed_count": 1,
-      "open_count": 0,
-      "open_tab_total": 0.0,
+      "open_count": 1,
+      "open_tab_total": 12.0,
       "tips": 0.0,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 68.0,
+      "card_total": 82.4,
       "discounts": [],
       "line_items": [
         {
@@ -80,6 +80,20 @@
           "category": "Canned Beer",
           "qty": 1.0,
           "gross": 4.0
+        },
+        {
+          "name": "Chips",
+          "variation": "Regular",
+          "category": "Snacks",
+          "qty": 1.0,
+          "gross": 2.0
+        },
+        {
+          "name": "Paddle Margarita",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
+          "gross": 10.0
         }
       ],
       "custom_amount_items": []
@@ -104,9 +118,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 68.0,
-    "transaction_count": 1,
+    "net_sales": 80.0,
+    "transaction_count": 2,
     "tips": 0.0,
-    "open_tab_total": 0.0
+    "open_tab_total": 12.0
   }
 }
