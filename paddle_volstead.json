@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-11T21:30:35Z",
-  "generated_at_et": "2026-12-11 16:30:35 EST",
+  "generated_at_utc": "2026-12-11T22:05:44Z",
+  "generated_at_et": "2026-12-11 17:05:44 EST",
   "business_day": "2026-12-11",
   "business_day_start_et": "2026-12-11 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-11T09:00:00Z",
-  "window_end_utc": "2026-12-11T21:30:35Z",
+  "window_end_utc": "2026-12-11T22:05:44Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,31 +27,66 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 21.0,
-      "tax_backout_base": 19.67,
-      "transaction_count": 1,
+      "net_sales": 67.0,
+      "tax_backout_base": 62.76,
+      "transaction_count": 4,
       "completed_count": 0,
-      "open_count": 1,
-      "open_tab_total": 21.0,
+      "open_count": 4,
+      "open_tab_total": 67.0,
       "tips": 0.0,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 0.0,
+      "card_total": 67.0,
       "discounts": [],
       "line_items": [
         {
           "name": "Titos",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 2.0,
-          "gross": 14.0
+          "qty": 3.0,
+          "gross": 21.0
         },
         {
           "name": "Fatheads Headhunter",
           "variation": "Regular",
           "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Kona Big Wave",
+          "variation": "Regular",
+          "category": "Draft Beer",
           "qty": 1.0,
-          "gross": 7.0
+          "gross": 6.0
+        },
+        {
+          "name": "Red Stripe",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Corona Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Shot And Snack",
+          "variation": "Regular",
+          "category": "Specials",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Superlyte Orange",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
         }
       ],
       "custom_amount_items": []
@@ -59,16 +94,16 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 206.2,
-      "tax_backout_base": 193.16,
-      "transaction_count": 7,
-      "completed_count": 7,
-      "open_count": 0,
-      "open_tab_total": 0.0,
+      "net_sales": 308.2,
+      "tax_backout_base": 288.71,
+      "transaction_count": 10,
+      "completed_count": 8,
+      "open_count": 2,
+      "open_tab_total": 52.0,
       "tips": 44.2,
       "tax_collected": 0.0,
-      "cash_total": 0.0,
-      "card_total": 206.2,
+      "cash_total": 50.0,
+      "card_total": 266.0,
       "discounts": [
         {
           "name": "Volstead Wed Half-Price Top 5",
@@ -78,11 +113,18 @@
       ],
       "line_items": [
         {
+          "name": "Old Fashioned",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 5.0,
+          "gross": 60.0
+        },
+        {
           "name": "Sazerac",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
-          "qty": 3.0,
-          "gross": 36.0
+          "qty": 4.0,
+          "gross": 48.0
         },
         {
           "name": "Betty White Lady",
@@ -92,11 +134,11 @@
           "gross": 42.0
         },
         {
-          "name": "Old Fashioned",
+          "name": "Penicillin",
           "variation": "Regular",
-          "category": "Bourbon - Whiskey",
-          "qty": 3.0,
-          "gross": 36.0
+          "category": "Scotch",
+          "qty": 2.0,
+          "gross": 28.0
         },
         {
           "name": "Darling Manhattan",
@@ -153,6 +195,27 @@
           "category": "Bourbon - Whiskey",
           "qty": 1.0,
           "gross": 14.0
+        },
+        {
+          "name": "Pain Killer",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Volstead Bloody",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Wise Woman",
+          "variation": "Regular",
+          "category": "Aperitifs / Low ABV",
+          "qty": 1.0,
+          "gross": 12.0
         }
       ],
       "custom_amount_items": []
@@ -160,9 +223,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 227.2,
-    "transaction_count": 8,
+    "net_sales": 375.2,
+    "transaction_count": 14,
     "tips": 44.2,
-    "open_tab_total": 21.0
+    "open_tab_total": 119.0
   }
 }
