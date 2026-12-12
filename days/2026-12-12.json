@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-12T20:13:26Z",
-  "generated_at_et": "2026-12-12 15:13:26 EST",
+  "generated_at_utc": "2026-12-12T20:51:22Z",
+  "generated_at_et": "2026-12-12 15:51:22 EST",
   "business_day": "2026-12-12",
   "business_day_start_et": "2026-12-12 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-12T09:00:00Z",
-  "window_end_utc": "2026-12-12T20:13:26Z",
+  "window_end_utc": "2026-12-12T20:51:22Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,24 +27,31 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 184.0,
-      "tax_backout_base": 172.37,
-      "transaction_count": 15,
-      "completed_count": 6,
-      "open_count": 9,
-      "open_tab_total": 99.0,
+      "net_sales": 258.0,
+      "tax_backout_base": 241.69,
+      "transaction_count": 21,
+      "completed_count": 7,
+      "open_count": 14,
+      "open_tab_total": 167.0,
       "tips": 0.0,
       "tax_collected": 0.0,
-      "cash_total": 85.0,
-      "card_total": 109.5,
+      "cash_total": 91.0,
+      "card_total": 169.6,
       "discounts": [],
       "line_items": [
         {
           "name": "Hot Nut",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 6.0,
-          "gross": 18.0
+          "qty": 13.0,
+          "gross": 39.0
+        },
+        {
+          "name": "Miller Lite Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 5.0,
+          "gross": 20.0
         },
         {
           "name": "Pacifico",
@@ -54,11 +61,11 @@
           "gross": 15.0
         },
         {
-          "name": "Miller Lite Can",
+          "name": "Busch Light",
           "variation": "Regular",
           "category": "Canned Beer",
           "qty": 3.0,
-          "gross": 12.0
+          "gross": 9.0
         },
         {
           "name": "Stroh\u2019s",
@@ -75,18 +82,18 @@
           "gross": 10.0
         },
         {
-          "name": "Busch Light",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 2.0,
-          "gross": 6.0
-        },
-        {
           "name": "Lemon Shake Up",
           "variation": "Regular",
           "category": "Specialty Drinks",
           "qty": 2.0,
           "gross": 18.0
+        },
+        {
+          "name": "Breck Christmas Ale",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 14.0
         },
         {
           "name": "Michelob Ultra Can",
@@ -103,6 +110,13 @@
           "gross": 12.0
         },
         {
+          "name": "Malibu",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
           "name": "High Noon - Lemon",
           "variation": "Regular",
           "category": "Seltzers",
@@ -117,18 +131,46 @@
           "gross": 11.0
         },
         {
-          "name": "Heineken 0.0",
+          "name": "Narragansett Lager",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Ketel One",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Modelo ESP bottle",
           "variation": "Regular",
           "category": "Bottled Beer",
           "qty": 1.0,
           "gross": 5.0
         },
         {
-          "name": "Breck Christmas Ale",
+          "name": "Blue Moon",
           "variation": "Regular",
-          "category": "Liquor",
+          "category": "Canned Beer",
           "qty": 1.0,
-          "gross": 7.0
+          "gross": 5.0
+        },
+        {
+          "name": "White Claw - Mango",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Heineken 0.0",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 5.0
         },
         {
           "name": "Fatheads Headhunter",
@@ -156,16 +198,16 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 292.25,
-      "tax_backout_base": 273.77,
-      "transaction_count": 6,
+      "net_sales": 370.25,
+      "tax_backout_base": 346.84,
+      "transaction_count": 8,
       "completed_count": 3,
-      "open_count": 3,
-      "open_tab_total": 101.0,
+      "open_count": 5,
+      "open_tab_total": 179.0,
       "tips": 38.25,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 312.5,
+      "card_total": 413.5,
       "discounts": [],
       "line_items": [
         {
@@ -179,8 +221,8 @@
           "name": "Weekly Special",
           "variation": "Regular",
           "category": "Specialty",
-          "qty": 4.0,
-          "gross": 48.0
+          "qty": 5.0,
+          "gross": 60.0
         },
         {
           "name": "Singapore Sling",
@@ -195,6 +237,27 @@
           "category": "Bourbon - Whiskey",
           "qty": 2.0,
           "gross": 24.0
+        },
+        {
+          "name": "French 76",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 2.0,
+          "gross": 24.0
+        },
+        {
+          "name": "Rum Old Fashioned",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 2.0,
+          "gross": 28.0
+        },
+        {
+          "name": "Kim Crawford Sauvignon Blanc",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 14.0
         },
         {
           "name": "Hendrick's Gin",
@@ -216,9 +279,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 476.25,
-    "transaction_count": 21,
+    "net_sales": 628.25,
+    "transaction_count": 29,
     "tips": 38.25,
-    "open_tab_total": 200.0
+    "open_tab_total": 346.0
   }
 }
