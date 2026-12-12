@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-12T14:54:08Z",
-  "generated_at_et": "2026-12-12 09:54:08 EST",
+  "generated_at_utc": "2026-12-12T20:13:26Z",
+  "generated_at_et": "2026-12-12 15:13:26 EST",
   "business_day": "2026-12-12",
   "business_day_start_et": "2026-12-12 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-12T09:00:00Z",
-  "window_end_utc": "2026-12-12T14:54:08Z",
+  "window_end_utc": "2026-12-12T20:13:26Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,41 +27,160 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 0.0,
-      "tax_backout_base": 0.0,
-      "transaction_count": 0,
-      "completed_count": 0,
-      "open_count": 0,
-      "open_tab_total": 0.0,
+      "net_sales": 184.0,
+      "tax_backout_base": 172.37,
+      "transaction_count": 15,
+      "completed_count": 6,
+      "open_count": 9,
+      "open_tab_total": 99.0,
       "tips": 0.0,
       "tax_collected": 0.0,
-      "cash_total": 0.0,
-      "card_total": 0.0,
+      "cash_total": 85.0,
+      "card_total": 109.5,
       "discounts": [],
-      "line_items": [],
-      "custom_amount_items": []
+      "line_items": [
+        {
+          "name": "Hot Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 6.0,
+          "gross": 18.0
+        },
+        {
+          "name": "Pacifico",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 3.0,
+          "gross": 15.0
+        },
+        {
+          "name": "Miller Lite Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 3.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Stroh\u2019s",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 3.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Corona Extra Bottle",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 2.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Busch Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Lemon Shake Up",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 2.0,
+          "gross": 18.0
+        },
+        {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Big Nut",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "High Noon - Lemon",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Lamarca Prosecco",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 11.0
+        },
+        {
+          "name": "Heineken 0.0",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Breck Christmas Ale",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Fatheads Headhunter",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Bourbonade",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 14.0
+        }
+      ],
+      "custom_amount_items": [
+        {
+          "name": "Gift Card",
+          "qty": 1.0,
+          "gross": 25.0
+        }
+      ]
     },
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 191.25,
-      "tax_backout_base": 179.16,
-      "transaction_count": 3,
+      "net_sales": 292.25,
+      "tax_backout_base": 273.77,
+      "transaction_count": 6,
       "completed_count": 3,
-      "open_count": 0,
-      "open_tab_total": 0.0,
+      "open_count": 3,
+      "open_tab_total": 101.0,
       "tips": 38.25,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 191.25,
+      "card_total": 312.5,
       "discounts": [],
       "line_items": [
         {
           "name": "Whiskey Sour",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
-          "qty": 6.0,
-          "gross": 84.0
+          "qty": 8.0,
+          "gross": 112.0
+        },
+        {
+          "name": "Weekly Special",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 4.0,
+          "gross": 48.0
         },
         {
           "name": "Singapore Sling",
@@ -74,15 +193,22 @@
           "name": "Old Fashioned",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
-          "qty": 1.0,
-          "gross": 12.0
+          "qty": 2.0,
+          "gross": 24.0
         },
         {
-          "name": "Weekly Special",
+          "name": "Hendrick's Gin",
+          "variation": "Regular",
+          "category": "Gin",
+          "qty": 1.0,
+          "gross": 11.0
+        },
+        {
+          "name": "Rand McNally\u2019s Remedy",
           "variation": "Regular",
           "category": "Specialty",
           "qty": 1.0,
-          "gross": 12.0
+          "gross": 14.0
         }
       ],
       "custom_amount_items": []
@@ -90,9 +216,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 191.25,
-    "transaction_count": 3,
+    "net_sales": 476.25,
+    "transaction_count": 21,
     "tips": 38.25,
-    "open_tab_total": 0.0
+    "open_tab_total": 200.0
   }
 }
