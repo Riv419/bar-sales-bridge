@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-13T19:33:52Z",
-  "generated_at_et": "2026-12-13 14:33:52 EST",
+  "generated_at_utc": "2026-12-13T20:01:35Z",
+  "generated_at_et": "2026-12-13 15:01:35 EST",
   "business_day": "2026-12-13",
   "business_day_start_et": "2026-12-13 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-13T09:00:00Z",
-  "window_end_utc": "2026-12-13T19:33:52Z",
+  "window_end_utc": "2026-12-13T20:01:35Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,12 +27,12 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 37.6,
-      "tax_backout_base": 35.22,
-      "transaction_count": 4,
+      "net_sales": 53.6,
+      "tax_backout_base": 50.21,
+      "transaction_count": 5,
       "completed_count": 0,
-      "open_count": 4,
-      "open_tab_total": 37.6,
+      "open_count": 5,
+      "open_tab_total": 53.6,
       "tips": 0.0,
       "tax_collected": 0.0,
       "cash_total": 0.0,
@@ -50,6 +50,27 @@
           "variation": "Regular",
           "category": "Canned Beer",
           "qty": 2.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Bota Box Pinot Grigio",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Busch Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 3.0
+        },
+        {
+          "name": "Ketel One",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
           "gross": 8.0
         },
         {
@@ -307,9 +328,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 741.1,
-    "transaction_count": 20,
+    "net_sales": 757.1,
+    "transaction_count": 21,
     "tips": 94.5,
-    "open_tab_total": 126.6
+    "open_tab_total": 142.6
   }
 }
