@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-13T20:01:35Z",
-  "generated_at_et": "2026-12-13 15:01:35 EST",
+  "generated_at_utc": "2026-12-14T08:59:13Z",
+  "generated_at_et": "2026-12-14 03:59:13 EST",
   "business_day": "2026-12-12",
   "business_day_start_et": "2026-12-12 04:00 EST",
   "is_final": true,
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 2507.65,
-      "tax_backout_base": 2349.09,
-      "transaction_count": 124,
+      "net_sales": 2481.65,
+      "tax_backout_base": 2324.73,
+      "transaction_count": 123,
       "completed_count": 108,
-      "open_count": 16,
-      "open_tab_total": 425.0,
+      "open_count": 15,
+      "open_tab_total": 399.0,
       "tips": 275.25,
       "tax_collected": 0.0,
       "cash_total": 498.0,
-      "card_total": 2089.2,
+      "card_total": 2063.2,
       "discounts": [
         {
           "name": "Mug Club",
@@ -189,13 +189,6 @@
           "gross": 20.0
         },
         {
-          "name": "Stroh\u2019s",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 5.0,
-          "gross": 15.0
-        },
-        {
           "name": "Woodford",
           "variation": "Regular",
           "category": "Liquor",
@@ -215,6 +208,13 @@
           "category": "Bottled Beer",
           "qty": 4.0,
           "gross": 20.0
+        },
+        {
+          "name": "Stroh\u2019s",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 4.0,
+          "gross": 12.0
         },
         {
           "name": "Espolon Blanco",
@@ -278,13 +278,6 @@
           "category": "Draft Beer",
           "qty": 3.0,
           "gross": 21.0
-        },
-        {
-          "name": "Lemon Shake Up",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 3.0,
-          "gross": 27.0
         },
         {
           "name": "Pacifico",
@@ -392,6 +385,13 @@
           "gross": 24.0
         },
         {
+          "name": "Lemon Shake Up",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 2.0,
+          "gross": 18.0
+        },
+        {
           "name": "Crown Royal Apple",
           "variation": "Regular",
           "category": "Liquor",
@@ -411,13 +411,6 @@
           "category": "Snacks",
           "qty": 2.0,
           "gross": 4.0
-        },
-        {
-          "name": "Bourbonade",
-          "variation": "Regular",
-          "category": "Bourbon",
-          "qty": 2.0,
-          "gross": 28.0
         },
         {
           "name": "Athletic Brewing Free Wave",
@@ -558,6 +551,13 @@
           "category": "Canned Beer",
           "qty": 1.0,
           "gross": 4.0
+        },
+        {
+          "name": "Bourbonade",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 14.0
         },
         {
           "name": "Nor'easter (Hurricane)",
@@ -725,31 +725,31 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 1815.25,
-      "tax_backout_base": 1700.47,
-      "transaction_count": 43,
+      "net_sales": 1608.25,
+      "tax_backout_base": 1506.56,
+      "transaction_count": 37,
       "completed_count": 10,
-      "open_count": 33,
-      "open_tab_total": 1423.0,
+      "open_count": 27,
+      "open_tab_total": 1216.0,
       "tips": 38.25,
       "tax_collected": 0.0,
       "cash_total": 171.0,
-      "card_total": 1929.85,
+      "card_total": 1674.0,
       "discounts": [],
       "line_items": [
-        {
-          "name": "Weekly Special",
-          "variation": "Regular",
-          "category": "Specialty",
-          "qty": 17.0,
-          "gross": 204.0
-        },
         {
           "name": "Whiskey Sour",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
-          "qty": 15.0,
-          "gross": 210.0
+          "qty": 13.0,
+          "gross": 182.0
+        },
+        {
+          "name": "Weekly Special",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 13.0,
+          "gross": 156.0
         },
         {
           "name": "Paulaner",
@@ -762,8 +762,8 @@
           "name": "Old Fashioned",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
-          "qty": 10.0,
-          "gross": 120.0
+          "qty": 9.0,
+          "gross": 108.0
         },
         {
           "name": "Margarita",
@@ -771,13 +771,6 @@
           "category": "Tequila",
           "qty": 8.0,
           "gross": 96.0
-        },
-        {
-          "name": "Rum Old Fashioned",
-          "variation": "Regular",
-          "category": "Specialty",
-          "qty": 6.0,
-          "gross": 84.0
         },
         {
           "name": "Madame Frankie\u2019s Midnight Special",
@@ -806,6 +799,13 @@
           "category": "Vodka",
           "qty": 5.0,
           "gross": 30.0
+        },
+        {
+          "name": "Rum Old Fashioned",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 4.0,
+          "gross": 56.0
         },
         {
           "name": "Singapore Sling",
@@ -899,20 +899,6 @@
           "gross": 20.0
         },
         {
-          "name": "Rand McNally\u2019s Remedy",
-          "variation": "Regular",
-          "category": "Specialty",
-          "qty": 2.0,
-          "gross": 28.0
-        },
-        {
-          "name": "French 76",
-          "variation": "Regular",
-          "category": "Vodka",
-          "qty": 2.0,
-          "gross": 24.0
-        },
-        {
           "name": "Penicillin",
           "variation": "Regular",
           "category": "Scotch",
@@ -997,6 +983,13 @@
           "gross": 10.0
         },
         {
+          "name": "Rand McNally\u2019s Remedy",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
           "name": "Seelbach",
           "variation": "Regular",
           "category": "Classic Cocktails",
@@ -1016,34 +1009,6 @@
           "category": null,
           "qty": 1.0,
           "gross": 14.0
-        },
-        {
-          "name": "Waldorf",
-          "variation": "Regular",
-          "category": "Scotch",
-          "qty": 1.0,
-          "gross": 14.0
-        },
-        {
-          "name": "The Old San Juan",
-          "variation": "Regular",
-          "category": "Weekly Special",
-          "qty": 1.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Kim Crawford Sauvignon Blanc",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 1.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Hendrick's Gin",
-          "variation": "Regular",
-          "category": "Gin",
-          "qty": 1.0,
-          "gross": 11.0
         }
       ],
       "custom_amount_items": []
@@ -1051,9 +1016,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 4322.9,
-    "transaction_count": 167,
+    "net_sales": 4089.9,
+    "transaction_count": 160,
     "tips": 313.5,
-    "open_tab_total": 1848.0
+    "open_tab_total": 1615.0
   }
 }
