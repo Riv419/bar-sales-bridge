@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-14T14:27:07Z",
-  "generated_at_et": "2026-12-14 09:27:07 EST",
+  "generated_at_utc": "2026-12-14T21:44:08Z",
+  "generated_at_et": "2026-12-14 16:44:08 EST",
   "business_day": "2026-12-14",
   "business_day_start_et": "2026-12-14 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-14T09:00:00Z",
-  "window_end_utc": "2026-12-14T14:27:07Z",
+  "window_end_utc": "2026-12-14T21:44:08Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,17 +27,22 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 478.55,
-      "tax_backout_base": 448.29,
-      "transaction_count": 15,
-      "completed_count": 15,
-      "open_count": 0,
-      "open_tab_total": 0.0,
-      "tips": 79.55,
+      "net_sales": 617.35,
+      "tax_backout_base": 578.31,
+      "transaction_count": 20,
+      "completed_count": 17,
+      "open_count": 3,
+      "open_tab_total": 76.0,
+      "tips": 92.35,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 478.55,
+      "card_total": 575.85,
       "discounts": [
+        {
+          "name": "HH Auto $2 Off",
+          "amount": 4.0,
+          "count": 2
+        },
         {
           "name": "Mug Club",
           "amount": 2.0,
@@ -81,6 +86,13 @@
           "gross": 40.0
         },
         {
+          "name": "Premium Liquor",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 4.0,
+          "gross": 16.0
+        },
+        {
           "name": "Lemon Shake Up",
           "variation": "Strawberry",
           "category": "Specialty Drinks",
@@ -100,6 +112,27 @@
           "category": "Wine",
           "qty": 3.0,
           "gross": 24.0
+        },
+        {
+          "name": "Sam Adams Winter White",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 3.0,
+          "gross": 18.0
+        },
+        {
+          "name": "Lemon Shake Up",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 3.0,
+          "gross": 27.0
+        },
+        {
+          "name": "Surfside Iced Tea + Lemonade",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 2.0,
+          "gross": 12.0
         },
         {
           "name": "Coors Banquet",
@@ -144,18 +177,53 @@
           "gross": 20.0
         },
         {
-          "name": "Sam Adams Winter White",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 2.0,
-          "gross": 12.0
-        },
-        {
           "name": "Shot And Snack",
           "variation": "Regular",
           "category": "Specials",
           "qty": 2.0,
           "gross": 20.0
+        },
+        {
+          "name": "Bud Light Bottle",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 2.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Bacardi Black",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Lemon Shake Up",
+          "variation": "Raspberry",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Maine Beer Company Lunch IPA",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Bourbonade",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Narragansett Lager",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 5.0
         },
         {
           "name": "Sun Cruiser Classic Iced Tea",
@@ -214,11 +282,18 @@
           "gross": 4.0
         },
         {
-          "name": "Premium Liquor",
+          "name": "High Noon - Peach",
           "variation": "Regular",
-          "category": "Liquor",
+          "category": "Seltzers",
           "qty": 1.0,
-          "gross": 4.0
+          "gross": 7.0
+        },
+        {
+          "name": "Suncruiser Iced Tea + Vodka",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 1.0,
+          "gross": 6.0
         }
       ],
       "custom_amount_items": []
@@ -226,24 +301,52 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 962.4,
-      "tax_backout_base": 901.55,
-      "transaction_count": 19,
-      "completed_count": 19,
+      "net_sales": 1452.75,
+      "tax_backout_base": 1360.89,
+      "transaction_count": 27,
+      "completed_count": 27,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 167.4,
+      "tips": 236.75,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 962.4,
+      "card_total": 1452.75,
       "discounts": [],
       "line_items": [
+        {
+          "name": "Weekly Special",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 12.0,
+          "gross": 144.0
+        },
         {
           "name": "Old Fashioned",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
+          "qty": 8.0,
+          "gross": 96.0
+        },
+        {
+          "name": "Madame Frankie\u2019s Midnight Special",
+          "variation": "Regular",
+          "category": "Modern Cocktails",
           "qty": 6.0,
-          "gross": 72.0
+          "gross": 90.0
+        },
+        {
+          "name": "Whiskey Sour",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 6.0,
+          "gross": 84.0
+        },
+        {
+          "name": "Chic-A-Cherry Cola",
+          "variation": "Regular",
+          "category": "Modern Cocktails",
+          "qty": 6.0,
+          "gross": 84.0
         },
         {
           "name": "Margarita",
@@ -253,25 +356,18 @@
           "gross": 72.0
         },
         {
-          "name": "Weekly Special",
+          "name": "French 75",
           "variation": "Regular",
-          "category": "Specialty",
-          "qty": 5.0,
-          "gross": 60.0
+          "category": "Gin",
+          "qty": 4.0,
+          "gross": 48.0
         },
         {
-          "name": "Madame Frankie\u2019s Midnight Special",
+          "name": "Magic Moment",
           "variation": "Regular",
           "category": "Modern Cocktails",
           "qty": 4.0,
-          "gross": 60.0
-        },
-        {
-          "name": "Chic-A-Cherry Cola",
-          "variation": "Regular",
-          "category": "Modern Cocktails",
-          "qty": 4.0,
-          "gross": 56.0
+          "gross": 48.0
         },
         {
           "name": "Volstead Bloody",
@@ -279,6 +375,13 @@
           "category": "Vodka",
           "qty": 4.0,
           "gross": 48.0
+        },
+        {
+          "name": "Betty White Lady",
+          "variation": "Regular",
+          "category": "Gin",
+          "qty": 3.0,
+          "gross": 42.0
         },
         {
           "name": "Wise Woman",
@@ -309,6 +412,27 @@
           "gross": 15.0
         },
         {
+          "name": "Brown Derby",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 2.0,
+          "gross": 24.0
+        },
+        {
+          "name": "Lake Serpent",
+          "variation": "Regular",
+          "category": "Modern Cocktails",
+          "qty": 2.0,
+          "gross": 28.0
+        },
+        {
+          "name": "Manhattan",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 2.0,
+          "gross": 26.0
+        },
+        {
           "name": "Sazerac",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
@@ -323,18 +447,46 @@
           "gross": 20.0
         },
         {
-          "name": "Whiskey Sour",
+          "name": "Godfather",
           "variation": "Regular",
-          "category": "Bourbon - Whiskey",
-          "qty": 2.0,
-          "gross": 28.0
+          "category": "Scotch",
+          "qty": 1.0,
+          "gross": 13.0
         },
         {
-          "name": "Magic Moment",
+          "name": "Busch Light",
           "variation": "Regular",
-          "category": "Modern Cocktails",
-          "qty": 2.0,
-          "gross": 24.0
+          "category": "Beer",
+          "qty": 1.0,
+          "gross": 3.0
+        },
+        {
+          "name": "Darling Manhattan",
+          "variation": "Regular",
+          "category": "Cocktail - Modern Signature",
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Makers Mark",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "James Rose",
+          "variation": "Regular",
+          "category": "After Dinner",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Jameson",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 8.0
         },
         {
           "name": "Singapore Sling",
@@ -351,25 +503,11 @@
           "gross": 14.0
         },
         {
-          "name": "Manhattan",
-          "variation": "Regular",
-          "category": "Bourbon - Whiskey",
-          "qty": 1.0,
-          "gross": 13.0
-        },
-        {
           "name": "Rum Old Fashioned",
           "variation": "Regular",
           "category": "Specialty",
           "qty": 1.0,
           "gross": 14.0
-        },
-        {
-          "name": "Brown Derby",
-          "variation": "Regular",
-          "category": "Bourbon - Whiskey",
-          "qty": 1.0,
-          "gross": 12.0
         },
         {
           "name": "White Night",
@@ -396,20 +534,6 @@
           "name": "Vesper",
           "variation": "Regular",
           "category": "Modern Cocktails",
-          "qty": 1.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Lake Serpent",
-          "variation": "Regular",
-          "category": "Modern Cocktails",
-          "qty": 1.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Betty White Lady",
-          "variation": "Regular",
-          "category": "Gin",
           "qty": 1.0,
           "gross": 14.0
         },
@@ -454,9 +578,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 1440.95,
-    "transaction_count": 34,
-    "tips": 246.95,
-    "open_tab_total": 0.0
+    "net_sales": 2070.1,
+    "transaction_count": 47,
+    "tips": 329.1,
+    "open_tab_total": 76.0
   }
 }

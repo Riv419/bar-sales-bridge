@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-14T14:27:07Z",
-  "generated_at_et": "2026-12-14 09:27:07 EST",
+  "generated_at_utc": "2026-12-14T21:44:08Z",
+  "generated_at_et": "2026-12-14 16:44:08 EST",
   "business_day": "2026-12-13",
   "business_day_start_et": "2026-12-13 04:00 EST",
   "is_final": true,
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 337.0,
-      "tax_backout_base": 315.69,
-      "transaction_count": 17,
+      "net_sales": 287.0,
+      "tax_backout_base": 268.85,
+      "transaction_count": 15,
       "completed_count": 15,
-      "open_count": 2,
-      "open_tab_total": 50.0,
+      "open_count": 0,
+      "open_tab_total": 0.0,
       "tips": 34.0,
       "tax_collected": 0.0,
       "cash_total": 67.0,
-      "card_total": 282.8,
+      "card_total": 220.0,
       "discounts": [
         {
           "name": "Mug Club",
@@ -63,13 +63,6 @@
           "category": null,
           "qty": 3.0,
           "gross": 21.0
-        },
-        {
-          "name": "Surfside Iced Tea + Lemonade",
-          "variation": "Regular",
-          "category": "Canned Drinks",
-          "qty": 3.0,
-          "gross": 18.0
         },
         {
           "name": "Bota Box Pinot Grigio",
@@ -114,13 +107,6 @@
           "gross": 16.0
         },
         {
-          "name": "Bourbonade",
-          "variation": "Regular",
-          "category": "Bourbon",
-          "qty": 2.0,
-          "gross": 28.0
-        },
-        {
           "name": "Michelob Ultra Can",
           "variation": "Regular",
           "category": "Canned Beer",
@@ -145,6 +131,13 @@
           "name": "Sam Adams Winter White",
           "variation": "Regular",
           "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Surfside Iced Tea + Lemonade",
+          "variation": "Regular",
+          "category": "Canned Drinks",
           "qty": 1.0,
           "gross": 6.0
         },
@@ -182,6 +175,13 @@
           "category": "Wine",
           "qty": 1.0,
           "gross": 8.0
+        },
+        {
+          "name": "Bourbonade",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 14.0
         },
         {
           "name": "Lemon Shake Up",
@@ -231,27 +231,6 @@
           "category": "Specialty Drinks",
           "qty": 1.0,
           "gross": 10.0
-        },
-        {
-          "name": "Narragansett Lager",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Lemon Shake Up",
-          "variation": "Raspberry",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 10.0
-        },
-        {
-          "name": "Maine Beer Company Lunch IPA",
-          "variation": "Regular",
-          "category": "Beer",
-          "qty": 1.0,
-          "gross": 9.0
         }
       ],
       "custom_amount_items": []
@@ -529,9 +508,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 1430.35,
-    "transaction_count": 43,
+    "net_sales": 1380.35,
+    "transaction_count": 41,
     "tips": 177.35,
-    "open_tab_total": 223.0
+    "open_tab_total": 173.0
   }
 }
