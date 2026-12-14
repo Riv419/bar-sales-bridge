@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-14T21:44:08Z",
-  "generated_at_et": "2026-12-14 16:44:08 EST",
+  "generated_at_utc": "2026-12-14T22:53:35Z",
+  "generated_at_et": "2026-12-14 17:53:35 EST",
   "business_day": "2026-12-14",
   "business_day_start_et": "2026-12-14 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-14T09:00:00Z",
-  "window_end_utc": "2026-12-14T21:44:08Z",
+  "window_end_utc": "2026-12-14T22:53:35Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,21 +27,21 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 617.35,
-      "tax_backout_base": 578.31,
-      "transaction_count": 20,
-      "completed_count": 17,
-      "open_count": 3,
-      "open_tab_total": 76.0,
+      "net_sales": 691.35,
+      "tax_backout_base": 647.63,
+      "transaction_count": 23,
+      "completed_count": 18,
+      "open_count": 5,
+      "open_tab_total": 147.0,
       "tips": 92.35,
       "tax_collected": 0.0,
-      "cash_total": 0.0,
-      "card_total": 575.85,
+      "cash_total": 3.0,
+      "card_total": 702.1,
       "discounts": [
         {
           "name": "HH Auto $2 Off",
-          "amount": 4.0,
-          "count": 2
+          "amount": 6.0,
+          "count": 3
         },
         {
           "name": "Mug Club",
@@ -54,8 +54,8 @@
           "name": "Hot Nut",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 13.0,
-          "gross": 39.0
+          "qty": 21.0,
+          "gross": 63.0
         },
         {
           "name": "Blue Moon",
@@ -72,6 +72,13 @@
           "gross": 36.0
         },
         {
+          "name": "Premium Liquor",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 5.0,
+          "gross": 20.0
+        },
+        {
           "name": "Michelob Ultra Can",
           "variation": "Regular",
           "category": "Canned Beer",
@@ -86,11 +93,11 @@
           "gross": 40.0
         },
         {
-          "name": "Premium Liquor",
+          "name": "Lemon Shake Up",
           "variation": "Regular",
-          "category": "Liquor",
+          "category": "Specialty Drinks",
           "qty": 4.0,
-          "gross": 16.0
+          "gross": 36.0
         },
         {
           "name": "Lemon Shake Up",
@@ -98,6 +105,13 @@
           "category": "Specialty Drinks",
           "qty": 3.0,
           "gross": 30.0
+        },
+        {
+          "name": "Bartons natural Vodka (Well)",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 3.0,
+          "gross": 18.0
         },
         {
           "name": "Montucky Cold Snack",
@@ -121,11 +135,11 @@
           "gross": 18.0
         },
         {
-          "name": "Lemon Shake Up",
+          "name": "Soda",
           "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 3.0,
-          "gross": 27.0
+          "category": "Beverages",
+          "qty": 2.0,
+          "gross": 6.0
         },
         {
           "name": "Surfside Iced Tea + Lemonade",
@@ -184,6 +198,20 @@
           "gross": 20.0
         },
         {
+          "name": "Espolon Blanco",
+          "variation": "Regular",
+          "category": "Tequila",
+          "qty": 2.0,
+          "gross": 18.0
+        },
+        {
+          "name": "High Noon - Peach",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
           "name": "Bud Light Bottle",
           "variation": "Regular",
           "category": "Bottled Beer",
@@ -233,13 +261,6 @@
           "gross": 6.0
         },
         {
-          "name": "Bartons natural Vodka (Well)",
-          "variation": "Regular",
-          "category": "Vodka",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
           "name": "Surfside Blueberry + Lemonade",
           "variation": "Regular",
           "category": "Canned Drinks",
@@ -282,13 +303,6 @@
           "gross": 4.0
         },
         {
-          "name": "High Noon - Peach",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
           "name": "Suncruiser Iced Tea + Vodka",
           "variation": "Regular",
           "category": "Beer",
@@ -301,16 +315,16 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 1452.75,
-      "tax_backout_base": 1360.89,
-      "transaction_count": 27,
+      "net_sales": 1478.75,
+      "tax_backout_base": 1385.25,
+      "transaction_count": 28,
       "completed_count": 27,
-      "open_count": 0,
-      "open_tab_total": 0.0,
+      "open_count": 1,
+      "open_tab_total": 26.0,
       "tips": 236.75,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 1452.75,
+      "card_total": 1478.75,
       "discounts": [],
       "line_items": [
         {
@@ -410,6 +424,13 @@
           "category": "Beer",
           "qty": 3.0,
           "gross": 15.0
+        },
+        {
+          "name": "Martini Monday",
+          "variation": "Regular",
+          "category": "other",
+          "qty": 3.0,
+          "gross": 21.0
         },
         {
           "name": "Brown Derby",
@@ -571,6 +592,13 @@
           "category": null,
           "qty": 1.0,
           "gross": 14.0
+        },
+        {
+          "name": "Guinness",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 1.0,
+          "gross": 5.0
         }
       ],
       "custom_amount_items": []
@@ -578,9 +606,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 2070.1,
-    "transaction_count": 47,
+    "net_sales": 2170.1,
+    "transaction_count": 51,
     "tips": 329.1,
-    "open_tab_total": 76.0
+    "open_tab_total": 173.0
   }
 }
