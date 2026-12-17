@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-17T06:04:37Z",
-  "generated_at_et": "2026-12-17 01:04:37 EST",
+  "generated_at_utc": "2026-12-17T11:17:29Z",
+  "generated_at_et": "2026-12-17 06:17:29 EST",
   "business_day": "2026-12-16",
   "business_day_start_et": "2026-12-16 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-16T09:00:00Z",
-  "window_end_utc": "2026-12-17T06:04:37Z",
+  "window_end_utc": "2026-12-17T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 598.8,
-      "tax_backout_base": 560.94,
+      "net_sales": 693.2,
+      "tax_backout_base": 649.37,
       "transaction_count": 29,
-      "completed_count": 15,
-      "open_count": 14,
-      "open_tab_total": 297.8,
-      "tips": 17.0,
+      "completed_count": 29,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 111.4,
       "tax_collected": 0.0,
       "cash_total": 151.0,
       "card_total": 542.2,
@@ -77,6 +77,13 @@
           "gross": 20.0
         },
         {
+          "name": "Moosehead",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 4.0,
+          "gross": 20.0
+        },
+        {
           "name": "Fireball",
           "variation": "Regular",
           "category": "Whiskey",
@@ -91,11 +98,11 @@
           "gross": 36.0
         },
         {
-          "name": "Moosehead",
+          "name": "Captain Morgan",
           "variation": "Regular",
-          "category": "Bottled Beer",
+          "category": "Liquor",
           "qty": 4.0,
-          "gross": 20.0
+          "gross": 24.0
         },
         {
           "name": "Fresh Fruit",
@@ -105,18 +112,18 @@
           "gross": 4.0
         },
         {
-          "name": "Captain Morgan",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 4.0,
-          "gross": 24.0
-        },
-        {
           "name": "Nog Nut",
           "variation": "Regular",
           "category": "Liquor",
           "qty": 4.0,
           "gross": 16.0
+        },
+        {
+          "name": "High Noon - Grapefruit",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 3.0,
+          "gross": 21.0
         },
         {
           "name": "Busch Light",
@@ -133,20 +140,6 @@
           "gross": 15.0
         },
         {
-          "name": "Titos",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 3.0,
-          "gross": 21.0
-        },
-        {
-          "name": "High Noon - Grapefruit",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 3.0,
-          "gross": 21.0
-        },
-        {
           "name": "Sam Adams Winter White",
           "variation": "Regular",
           "category": "Draft Beer",
@@ -154,25 +147,11 @@
           "gross": 18.0
         },
         {
-          "name": "Green Tea",
+          "name": "Titos",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 2.0,
-          "gross": 12.0
-        },
-        {
-          "name": "Chips",
-          "variation": "Regular",
-          "category": "Snacks",
-          "qty": 2.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Troegs Blizzard of Hops IPA",
-          "variation": "Regular",
-          "category": null,
-          "qty": 2.0,
-          "gross": 14.0
+          "qty": 3.0,
+          "gross": 21.0
         },
         {
           "name": "Orange Creamsicle",
@@ -182,53 +161,25 @@
           "gross": 24.0
         },
         {
-          "name": "Bartons natural Vodka (Well)",
+          "name": "Chips",
           "variation": "Regular",
-          "category": "Vodka",
-          "qty": 1.0,
-          "gross": 6.0
+          "category": "Snacks",
+          "qty": 2.0,
+          "gross": 4.0
         },
         {
-          "name": "Pacifico",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Espolon Reposado",
+          "name": "Green Tea",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 1.0,
-          "gross": 10.0
+          "qty": 2.0,
+          "gross": 12.0
         },
         {
-          "name": "Surfside Strawberry",
-          "variation": "Regular",
-          "category": "Canned Drinks",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Athletic Brewing Run Wild",
+          "name": "Troegs Blizzard of Hops IPA",
           "variation": "Regular",
           "category": null,
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Allagash Ski House",
-          "variation": "Regular",
-          "category": null,
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "The Federalist Honest Red Blend",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 1.0,
-          "gross": 8.0
+          "qty": 2.0,
+          "gross": 14.0
         },
         {
           "name": "Coors Light Aluminum Bottle",
@@ -245,6 +196,34 @@
           "gross": 5.0
         },
         {
+          "name": "Labatt Blue Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Athletic Brewing Run Wild",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Soda",
+          "variation": "Regular",
+          "category": "Beverages",
+          "qty": 1.0,
+          "gross": 3.0
+        },
+        {
+          "name": "Allagash Ski House",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
           "name": "Paddle Margarita",
           "variation": "Regular",
           "category": "Specialty Drinks",
@@ -259,30 +238,51 @@
           "gross": 11.0
         },
         {
-          "name": "Labatt Blue Light",
+          "name": "Espolon Reposado",
           "variation": "Regular",
-          "category": "Canned Beer",
+          "category": "Liquor",
           "qty": 1.0,
-          "gross": 4.0
+          "gross": 10.0
         },
         {
-          "name": "Soda",
+          "name": "Surfside Strawberry",
           "variation": "Regular",
-          "category": "Beverages",
+          "category": "Canned Drinks",
           "qty": 1.0,
-          "gross": 3.0
+          "gross": 6.0
+        },
+        {
+          "name": "The Federalist Honest Red Blend",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Bartons natural Vodka (Well)",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Pacifico",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 5.0
         }
       ],
       "custom_amount_items": [
         {
-          "name": "Gift Card",
-          "qty": 4.0,
-          "gross": 115.0
-        },
-        {
           "name": "(custom amount)",
           "qty": 2.0,
           "gross": 6.0
+        },
+        {
+          "name": "Gift Card",
+          "qty": 4.0,
+          "gross": 115.0
         }
       ]
     },
@@ -493,9 +493,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 1287.3,
+    "net_sales": 1381.7,
     "transaction_count": 52,
-    "tips": 80.5,
-    "open_tab_total": 555.8
+    "tips": 174.9,
+    "open_tab_total": 258.0
   }
 }
