@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-18T05:34:58Z",
-  "generated_at_et": "2026-12-18 00:34:58 EST",
+  "generated_at_utc": "2026-12-18T10:50:24Z",
+  "generated_at_et": "2026-12-18 05:50:24 EST",
   "business_day": "2026-12-17",
   "business_day_start_et": "2026-12-17 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-17T09:00:00Z",
-  "window_end_utc": "2026-12-18T05:34:58Z",
+  "window_end_utc": "2026-12-18T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 475.8,
-      "tax_backout_base": 445.71,
+      "net_sales": 556.0,
+      "tax_backout_base": 520.84,
       "transaction_count": 30,
-      "completed_count": 11,
-      "open_count": 19,
-      "open_tab_total": 288.8,
-      "tips": 0.0,
+      "completed_count": 28,
+      "open_count": 2,
+      "open_tab_total": 36.0,
+      "tips": 80.2,
       "tax_collected": 0.0,
       "cash_total": 187.0,
       "card_total": 376.2,
@@ -98,6 +98,13 @@
           "gross": 18.0
         },
         {
+          "name": "Little Kings",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 3.0,
+          "gross": 6.0
+        },
+        {
           "name": "Espolon Reposado",
           "variation": "Regular",
           "category": "Liquor",
@@ -112,11 +119,11 @@
           "gross": 12.0
         },
         {
-          "name": "Little Kings",
+          "name": "Corona Light",
           "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 3.0,
-          "gross": 6.0
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 10.0
         },
         {
           "name": "Superlyte Blue",
@@ -161,11 +168,39 @@
           "gross": 12.0
         },
         {
-          "name": "Corona Light",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 2.0,
+          "name": "Lemon Shake Up",
+          "variation": "Strawberry",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
           "gross": 10.0
+        },
+        {
+          "name": "Maine Beer Company Lunch IPA",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Athletic Brewing Run Wild",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Allagash Ski House",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Long Drink Cranberry",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
         },
         {
           "name": "Michelob Ultra Can",
@@ -201,41 +236,6 @@
           "category": "Tequila",
           "qty": 1.0,
           "gross": 9.0
-        },
-        {
-          "name": "Athletic Brewing Run Wild",
-          "variation": "Regular",
-          "category": null,
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Lemon Shake Up",
-          "variation": "Strawberry",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 10.0
-        },
-        {
-          "name": "Maine Beer Company Lunch IPA",
-          "variation": "Regular",
-          "category": "Beer",
-          "qty": 1.0,
-          "gross": 9.0
-        },
-        {
-          "name": "Allagash Ski House",
-          "variation": "Regular",
-          "category": null,
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Long Drink Cranberry",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
         }
       ],
       "custom_amount_items": []
@@ -317,9 +317,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 726.8,
+    "net_sales": 807.0,
     "transaction_count": 40,
-    "tips": 0.0,
-    "open_tab_total": 475.8
+    "tips": 80.2,
+    "open_tab_total": 223.0
   }
 }
