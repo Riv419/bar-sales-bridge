@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-17T23:39:23Z",
-  "generated_at_et": "2026-12-17 18:39:23 EST",
+  "generated_at_utc": "2026-12-18T02:45:36Z",
+  "generated_at_et": "2026-12-17 21:45:36 EST",
   "business_day": "2026-12-17",
   "business_day_start_et": "2026-12-17 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-17T09:00:00Z",
-  "window_end_utc": "2026-12-17T23:39:23Z",
+  "window_end_utc": "2026-12-18T02:45:36Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,21 +27,26 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 241.0,
-      "tax_backout_base": 225.76,
-      "transaction_count": 12,
-      "completed_count": 6,
-      "open_count": 6,
-      "open_tab_total": 133.0,
+      "net_sales": 446.0,
+      "tax_backout_base": 417.8,
+      "transaction_count": 27,
+      "completed_count": 10,
+      "open_count": 17,
+      "open_tab_total": 278.0,
       "tips": 0.0,
       "tax_collected": 0.0,
-      "cash_total": 108.0,
-      "card_total": 32.0,
+      "cash_total": 168.0,
+      "card_total": 363.8,
       "discounts": [
         {
           "name": "HH Auto $2 Off",
           "amount": 4.0,
           "count": 2
+        },
+        {
+          "name": "Mug Club",
+          "amount": 1.0,
+          "count": 1
         }
       ],
       "line_items": [
@@ -49,8 +54,8 @@
           "name": "Hot Nut",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 20.0,
-          "gross": 60.0
+          "qty": 52.0,
+          "gross": 156.0
         },
         {
           "name": "Peppermint Patty Nut",
@@ -67,11 +72,60 @@
           "gross": 30.0
         },
         {
+          "name": "Busch Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 4.0,
+          "gross": 12.0
+        },
+        {
           "name": "Bartons natural Vodka (Well)",
           "variation": "Regular",
           "category": "Vodka",
+          "qty": 4.0,
+          "gross": 24.0
+        },
+        {
+          "name": "Kona Big Wave",
+          "variation": "Regular",
+          "category": "Draft Beer",
           "qty": 3.0,
           "gross": 18.0
+        },
+        {
+          "name": "Espolon Reposado",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 3.0,
+          "gross": 30.0
+        },
+        {
+          "name": "Coors Banquet",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 3.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Little Kings",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 3.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Superlyte Blue",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Bota Box Pinot Grigio",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 2.0,
+          "gross": 10.0
         },
         {
           "name": "Jack Daniels",
@@ -102,18 +156,11 @@
           "gross": 12.0
         },
         {
-          "name": "Busch Light",
+          "name": "Corona Light",
           "variation": "Regular",
           "category": "Canned Beer",
           "qty": 2.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Little Kings",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 2.0,
-          "gross": 4.0
+          "gross": 10.0
         },
         {
           "name": "Bud Light Bottle",
@@ -130,18 +177,18 @@
           "gross": 9.0
         },
         {
-          "name": "Espolon Reposado",
-          "variation": "Regular",
-          "category": "Liquor",
+          "name": "Lemon Shake Up",
+          "variation": "Strawberry",
+          "category": "Specialty Drinks",
           "qty": 1.0,
           "gross": 10.0
         },
         {
-          "name": "Corona Light",
+          "name": "Maine Beer Company Lunch IPA",
           "variation": "Regular",
-          "category": "Canned Beer",
+          "category": "Beer",
           "qty": 1.0,
-          "gross": 5.0
+          "gross": 9.0
         },
         {
           "name": "Allagash Ski House",
@@ -163,31 +210,73 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 44.0,
-      "tax_backout_base": 41.22,
-      "transaction_count": 2,
-      "completed_count": 2,
-      "open_count": 0,
-      "open_tab_total": 0.0,
+      "net_sales": 251.0,
+      "tax_backout_base": 235.13,
+      "transaction_count": 8,
+      "completed_count": 4,
+      "open_count": 4,
+      "open_tab_total": 187.0,
       "tips": 0.0,
       "tax_collected": 0.0,
-      "cash_total": 44.0,
-      "card_total": 0.0,
+      "cash_total": 64.0,
+      "card_total": 53.0,
       "discounts": [],
       "line_items": [
         {
           "name": "Paulaner",
           "variation": "Regular",
           "category": "Beer",
-          "qty": 4.0,
-          "gross": 20.0
+          "qty": 9.0,
+          "gross": 45.0
         },
         {
           "name": "Weekly Special",
           "variation": "Regular",
           "category": "Specialty",
+          "qty": 6.0,
+          "gross": 72.0
+        },
+        {
+          "name": "Blood & Sand",
+          "variation": "Regular",
+          "category": "Scotch",
+          "qty": 3.0,
+          "gross": 39.0
+        },
+        {
+          "name": "Grey Goose",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 3.0,
+          "gross": 30.0
+        },
+        {
+          "name": "French 75",
+          "variation": "Regular",
+          "category": "Gin",
           "qty": 2.0,
           "gross": 24.0
+        },
+        {
+          "name": "Chic-A-Cherry Cola",
+          "variation": "Regular",
+          "category": "Modern Cocktails",
+          "qty": 2.0,
+          "gross": 28.0
+        },
+        {
+          "name": "Pacifico",
+          "variation": "Regular",
+          "category": null,
+          "qty": 2.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Busch Light",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 1.0,
+          "gross": 3.0
         }
       ],
       "custom_amount_items": []
@@ -195,9 +284,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 285.0,
-    "transaction_count": 14,
+    "net_sales": 697.0,
+    "transaction_count": 35,
     "tips": 0.0,
-    "open_tab_total": 133.0
+    "open_tab_total": 465.0
   }
 }
