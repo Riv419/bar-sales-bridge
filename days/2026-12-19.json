@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T02:42:42Z",
-  "generated_at_et": "2026-12-20 21:42:42 EST",
+  "generated_at_utc": "2026-12-21T05:52:00Z",
+  "generated_at_et": "2026-12-21 00:52:00 EST",
   "business_day": "2026-12-19",
   "business_day_start_et": "2026-12-19 04:00 EST",
   "is_final": true,
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 2122.9,
-      "tax_backout_base": 1988.67,
-      "transaction_count": 86,
+      "net_sales": 2078.9,
+      "tax_backout_base": 1947.45,
+      "transaction_count": 85,
       "completed_count": 76,
-      "open_count": 10,
-      "open_tab_total": 342.0,
+      "open_count": 9,
+      "open_tab_total": 298.0,
       "tips": 193.9,
       "tax_collected": 0.0,
       "cash_total": 549.0,
-      "card_total": 1617.5,
+      "card_total": 1562.5,
       "discounts": [
         {
           "name": "Mug Club",
@@ -79,13 +79,6 @@
           "gross": 119.0
         },
         {
-          "name": "Titos",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 17.0,
-          "gross": 119.0
-        },
-        {
           "name": "Nog Nut",
           "variation": "Regular",
           "category": "Liquor",
@@ -98,6 +91,13 @@
           "category": "Draft Beer",
           "qty": 12.0,
           "gross": 72.0
+        },
+        {
+          "name": "Titos",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 12.0,
+          "gross": 84.0
         },
         {
           "name": "Big Nut",
@@ -595,13 +595,6 @@
           "category": "Liquor",
           "qty": 1.0,
           "gross": 8.0
-        },
-        {
-          "name": "Lemon Shake Up",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 9.0
         }
       ],
       "custom_amount_items": []
@@ -611,9 +604,9 @@
       "location_id": "G9XHMF97SD95W",
       "net_sales": 1397.65,
       "tax_backout_base": 1309.27,
-      "transaction_count": 37,
+      "transaction_count": 36,
       "completed_count": 11,
-      "open_count": 26,
+      "open_count": 25,
       "open_tab_total": 1025.4,
       "tips": 54.25,
       "tax_collected": 0.0,
@@ -919,9 +912,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 3520.55,
-    "transaction_count": 123,
+    "net_sales": 3476.55,
+    "transaction_count": 121,
     "tips": 248.15,
-    "open_tab_total": 1367.4
+    "open_tab_total": 1323.4
   }
 }
