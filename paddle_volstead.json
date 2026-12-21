@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-20T23:36:50Z",
-  "generated_at_et": "2026-12-20 18:36:50 EST",
+  "generated_at_utc": "2026-12-21T02:42:42Z",
+  "generated_at_et": "2026-12-20 21:42:42 EST",
   "business_day": "2026-12-20",
   "business_day_start_et": "2026-12-20 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-20T09:00:00Z",
-  "window_end_utc": "2026-12-20T23:36:50Z",
+  "window_end_utc": "2026-12-21T02:42:42Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 237.4,
-      "tax_backout_base": 222.39,
-      "transaction_count": 11,
-      "completed_count": 6,
-      "open_count": 5,
-      "open_tab_total": 93.4,
+      "net_sales": 266.4,
+      "tax_backout_base": 249.56,
+      "transaction_count": 14,
+      "completed_count": 8,
+      "open_count": 6,
+      "open_tab_total": 100.4,
       "tips": 0.0,
       "tax_collected": 0.0,
-      "cash_total": 144.0,
-      "card_total": 116.9,
+      "cash_total": 166.0,
+      "card_total": 123.9,
       "discounts": [
         {
           "name": "Employee Discount",
@@ -49,7 +49,14 @@
           "name": "Hot Nut",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 8.0,
+          "qty": 9.0,
+          "gross": 27.0
+        },
+        {
+          "name": "Mai Tai",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 2.0,
           "gross": 24.0
         },
         {
@@ -116,6 +123,13 @@
           "gross": 12.0
         },
         {
+          "name": "Jackie O's Sea Foam",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
           "name": "Espolon Blanco",
           "variation": "Regular",
           "category": "Tequila",
@@ -137,11 +151,11 @@
           "gross": 6.0
         },
         {
-          "name": "Mai Tai",
+          "name": "Baithouse Ho Ho Christmas Ale",
           "variation": "Regular",
-          "category": "Specialty Drinks",
+          "category": "Draft Beer",
           "qty": 1.0,
-          "gross": 12.0
+          "gross": 7.0
         },
         {
           "name": "Michelob Ultra Can",
@@ -211,18 +225,32 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 720.65,
-      "tax_backout_base": 675.08,
-      "transaction_count": 17,
-      "completed_count": 15,
-      "open_count": 2,
-      "open_tab_total": 110.0,
+      "net_sales": 942.65,
+      "tax_backout_base": 883.04,
+      "transaction_count": 23,
+      "completed_count": 17,
+      "open_count": 6,
+      "open_tab_total": 257.0,
       "tips": 126.65,
       "tax_collected": 0.0,
-      "cash_total": 0.0,
-      "card_total": 746.75,
+      "cash_total": 75.0,
+      "card_total": 938.75,
       "discounts": [],
       "line_items": [
+        {
+          "name": "Weekly Special",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 10.0,
+          "gross": 120.0
+        },
+        {
+          "name": "Paulaner",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 9.0,
+          "gross": 45.0
+        },
         {
           "name": "Old Fashioned",
           "variation": "Regular",
@@ -231,11 +259,11 @@
           "gross": 96.0
         },
         {
-          "name": "Weekly Special",
+          "name": "Pacifico",
           "variation": "Regular",
-          "category": "Specialty",
-          "qty": 5.0,
-          "gross": 60.0
+          "category": null,
+          "qty": 7.0,
+          "gross": 35.0
         },
         {
           "name": "Betty White Lady",
@@ -243,6 +271,13 @@
           "category": "Gin",
           "qty": 4.0,
           "gross": 56.0
+        },
+        {
+          "name": "Bulleit Rye",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 3.0,
+          "gross": 30.0
         },
         {
           "name": "Margarita",
@@ -299,6 +334,13 @@
           "category": "Mules",
           "qty": 2.0,
           "gross": 20.0
+        },
+        {
+          "name": "Sazerac",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 2.0,
+          "gross": 24.0
         },
         {
           "name": "Vesper",
@@ -371,6 +413,20 @@
           "gross": 9.0
         },
         {
+          "name": "Darling Manhattan",
+          "variation": "Regular",
+          "category": "Cocktail - Modern Signature",
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Lake Serpent",
+          "variation": "Regular",
+          "category": "Modern Cocktails",
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
           "name": "Corpse Reviver #2",
           "variation": "Regular",
           "category": "Gin",
@@ -390,9 +446,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 958.05,
-    "transaction_count": 28,
+    "net_sales": 1209.05,
+    "transaction_count": 37,
     "tips": 126.65,
-    "open_tab_total": 203.4
+    "open_tab_total": 357.4
   }
 }
