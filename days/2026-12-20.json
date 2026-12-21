@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-21T05:52:00Z",
-  "generated_at_et": "2026-12-21 00:52:00 EST",
+  "generated_at_utc": "2026-12-21T12:23:52Z",
+  "generated_at_et": "2026-12-21 07:23:52 EST",
   "business_day": "2026-12-20",
   "business_day_start_et": "2026-12-20 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-20T09:00:00Z",
-  "window_end_utc": "2026-12-21T05:52:00Z",
+  "window_end_utc": "2026-12-21T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 321.4,
-      "tax_backout_base": 301.08,
+      "net_sales": 344.9,
+      "tax_backout_base": 323.09,
       "transaction_count": 15,
-      "completed_count": 9,
-      "open_count": 6,
-      "open_tab_total": 100.4,
-      "tips": 11.0,
+      "completed_count": 15,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 34.5,
       "tax_collected": 0.0,
       "cash_total": 166.0,
       "card_total": 178.9,
@@ -58,6 +58,20 @@
           "category": "Liquor",
           "qty": 5.0,
           "gross": 35.0
+        },
+        {
+          "name": "Tanqueray",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Sam Adams Winter White",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 12.0
         },
         {
           "name": "Mai Tai",
@@ -116,18 +130,67 @@
           "gross": 12.0
         },
         {
-          "name": "Tanqueray",
+          "name": "Chips",
           "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 14.0
+          "category": "Snacks",
+          "qty": 1.0,
+          "gross": 2.0
         },
         {
-          "name": "Sam Adams Winter White",
+          "name": "Hofbrau",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Baithouse Ho Ho Christmas Ale",
           "variation": "Regular",
           "category": "Draft Beer",
-          "qty": 2.0,
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "The Botanist",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
           "gross": 12.0
+        },
+        {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Coors Banquet",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Red Stripe",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Pacifico",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Grey Goose",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 10.0
         },
         {
           "name": "Lemon Shake Up",
@@ -163,69 +226,6 @@
           "category": "Canned Drinks",
           "qty": 1.0,
           "gross": 6.0
-        },
-        {
-          "name": "Baithouse Ho Ho Christmas Ale",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Michelob Ultra Can",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Coors Banquet",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Red Stripe",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Hofbrau",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Chips",
-          "variation": "Regular",
-          "category": "Snacks",
-          "qty": 1.0,
-          "gross": 2.0
-        },
-        {
-          "name": "Pacifico",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Grey Goose",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 10.0
-        },
-        {
-          "name": "The Botanist",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 12.0
         }
       ],
       "custom_amount_items": [
@@ -239,31 +239,31 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 942.65,
-      "tax_backout_base": 883.04,
-      "transaction_count": 24,
-      "completed_count": 18,
+      "net_sales": 963.05,
+      "tax_backout_base": 902.15,
+      "transaction_count": 25,
+      "completed_count": 19,
       "open_count": 6,
       "open_tab_total": 257.0,
-      "tips": 126.65,
+      "tips": 130.05,
       "tax_collected": 0.0,
       "cash_total": 75.0,
-      "card_total": 938.75,
+      "card_total": 959.15,
       "discounts": [],
       "line_items": [
+        {
+          "name": "Paulaner",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 10.0,
+          "gross": 50.0
+        },
         {
           "name": "Weekly Special",
           "variation": "Regular",
           "category": "Specialty",
           "qty": 10.0,
           "gross": 120.0
-        },
-        {
-          "name": "Paulaner",
-          "variation": "Regular",
-          "category": "Beer",
-          "qty": 9.0,
-          "gross": 45.0
         },
         {
           "name": "Old Fashioned",
@@ -364,6 +364,20 @@
           "gross": 28.0
         },
         {
+          "name": "Gin Fizz",
+          "variation": "Regular",
+          "category": "Classic Cocktails",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Soda (All)",
+          "variation": "Regular",
+          "category": "Soda",
+          "qty": 1.0,
+          "gross": 2.0
+        },
+        {
           "name": "Manhattan",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
@@ -460,9 +474,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 1264.05,
-    "transaction_count": 39,
-    "tips": 137.65,
-    "open_tab_total": 357.4
+    "net_sales": 1307.95,
+    "transaction_count": 40,
+    "tips": 164.55,
+    "open_tab_total": 257.0
   }
 }
