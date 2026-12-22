@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-22T06:49:39Z",
-  "generated_at_et": "2026-12-22 01:49:39 EST",
+  "generated_at_utc": "2026-12-22T12:10:48Z",
+  "generated_at_et": "2026-12-22 07:10:48 EST",
   "business_day": "2026-12-21",
   "business_day_start_et": "2026-12-21 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-21T09:00:00Z",
-  "window_end_utc": "2026-12-22T06:49:39Z",
+  "window_end_utc": "2026-12-22T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 926.2,
-      "tax_backout_base": 867.63,
+      "net_sales": 1030.55,
+      "tax_backout_base": 965.39,
       "transaction_count": 37,
-      "completed_count": 20,
-      "open_count": 17,
-      "open_tab_total": 401.6,
-      "tips": 32.6,
+      "completed_count": 36,
+      "open_count": 1,
+      "open_tab_total": 29.0,
+      "tips": 136.95,
       "tax_collected": 0.0,
       "cash_total": 169.0,
       "card_total": 868.8,
@@ -124,11 +124,11 @@
           "gross": 16.0
         },
         {
-          "name": "Peppermint Patty Nut",
+          "name": "Surfside Lemonade & Vodka",
           "variation": "Regular",
-          "category": "Liquor",
+          "category": "Canned Drinks",
           "qty": 3.0,
-          "gross": 12.0
+          "gross": 18.0
         },
         {
           "name": "Busch Light",
@@ -138,9 +138,23 @@
           "gross": 9.0
         },
         {
-          "name": "Carolans Irish Cream",
+          "name": "Corona Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 3.0,
+          "gross": 15.0
+        },
+        {
+          "name": "Captain Morgan",
           "variation": "Regular",
           "category": "Liquor",
+          "qty": 3.0,
+          "gross": 18.0
+        },
+        {
+          "name": "Troegs Blizzard of Hops IPA",
+          "variation": "Regular",
+          "category": null,
           "qty": 3.0,
           "gross": 21.0
         },
@@ -152,11 +166,18 @@
           "gross": 6.0
         },
         {
-          "name": "Captain Morgan",
+          "name": "Peppermint Patty Nut",
           "variation": "Regular",
           "category": "Liquor",
           "qty": 3.0,
-          "gross": 18.0
+          "gross": 12.0
+        },
+        {
+          "name": "Carolans Irish Cream",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 3.0,
+          "gross": 21.0
         },
         {
           "name": "Cucumber Smash",
@@ -171,55 +192,6 @@
           "category": "Seltzers",
           "qty": 3.0,
           "gross": 18.0
-        },
-        {
-          "name": "Troegs Blizzard of Hops IPA",
-          "variation": "Regular",
-          "category": null,
-          "qty": 3.0,
-          "gross": 21.0
-        },
-        {
-          "name": "Surfside Lemonade & Vodka",
-          "variation": "Regular",
-          "category": "Canned Drinks",
-          "qty": 3.0,
-          "gross": 18.0
-        },
-        {
-          "name": "Corona Light",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 3.0,
-          "gross": 15.0
-        },
-        {
-          "name": "Paddle Paloma",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 2.0,
-          "gross": 24.0
-        },
-        {
-          "name": "Paddle Margarita",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 2.0,
-          "gross": 20.0
-        },
-        {
-          "name": "Bacardi Light",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Knob Creek Bourbon",
-          "variation": "Regular",
-          "category": "Bourbon",
-          "qty": 2.0,
-          "gross": 24.0
         },
         {
           "name": "Surfside Iced Tea + Lemonade",
@@ -243,11 +215,95 @@
           "gross": 20.0
         },
         {
+          "name": "Knob Creek Bourbon",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 2.0,
+          "gross": 24.0
+        },
+        {
           "name": "White Claw - Raspberry",
           "variation": "Regular",
           "category": "Seltzers",
           "qty": 2.0,
           "gross": 12.0
+        },
+        {
+          "name": "Paddle Paloma",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 2.0,
+          "gross": 24.0
+        },
+        {
+          "name": "Paddle Margarita",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 2.0,
+          "gross": 20.0
+        },
+        {
+          "name": "Bacardi Light",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Shot And Snack",
+          "variation": "Regular",
+          "category": "Specials",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Clase Azul",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 28.0
+        },
+        {
+          "name": "Paddle Bar Tank",
+          "variation": "Regular",
+          "category": "Paddle Bar Apparel",
+          "qty": 1.0,
+          "gross": 23.0
+        },
+        {
+          "name": "Irish Coffee",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "High Noon - Peach",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Ketel One",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 8.0
+        },
+        {
+          "name": "White Claw - Ruby Grapefruit",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
         },
         {
           "name": "Premium Liquor",
@@ -313,67 +369,11 @@
           "gross": 8.0
         },
         {
-          "name": "Paddle Bar Tank",
-          "variation": "Regular",
-          "category": "Paddle Bar Apparel",
-          "qty": 1.0,
-          "gross": 23.0
-        },
-        {
-          "name": "White Claw - Ruby Grapefruit",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Michelob Ultra Can",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Irish Coffee",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 10.0
-        },
-        {
-          "name": "Clase Azul",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 28.0
-        },
-        {
-          "name": "High Noon - Peach",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Ketel One",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 8.0
-        },
-        {
           "name": "Sam Adams Winter White",
           "variation": "Regular",
           "category": "Draft Beer",
           "qty": 1.0,
           "gross": 6.0
-        },
-        {
-          "name": "Shot And Snack",
-          "variation": "Regular",
-          "category": "Specials",
-          "qty": 1.0,
-          "gross": 10.0
         }
       ],
       "custom_amount_items": [
@@ -663,9 +663,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 2487.7,
+    "net_sales": 2592.05,
     "transaction_count": 73,
-    "tips": 268.7,
-    "open_tab_total": 645.6
+    "tips": 373.05,
+    "open_tab_total": 273.0
   }
 }
