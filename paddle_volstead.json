@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-23T11:52:52Z",
-  "generated_at_et": "2026-12-23 06:52:52 EST",
+  "generated_at_utc": "2026-12-23T12:27:01Z",
+  "generated_at_et": "2026-12-23 07:27:01 EST",
   "business_day": "2026-12-23",
   "business_day_start_et": "2026-12-23 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-23T09:00:00Z",
-  "window_end_utc": "2026-12-23T11:52:52Z",
+  "window_end_utc": "2026-12-23T12:27:01Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
