@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-24T06:20:43Z",
-  "generated_at_et": "2026-12-24 01:20:43 EST",
+  "generated_at_utc": "2026-12-24T11:58:39Z",
+  "generated_at_et": "2026-12-24 06:58:39 EST",
   "business_day": "2026-12-23",
   "business_day_start_et": "2026-12-23 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-23T09:00:00Z",
-  "window_end_utc": "2026-12-24T06:20:43Z",
+  "window_end_utc": "2026-12-24T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 1445.35,
-      "tax_backout_base": 1353.96,
+      "net_sales": 1642.55,
+      "tax_backout_base": 1538.69,
       "transaction_count": 63,
-      "completed_count": 26,
-      "open_count": 37,
-      "open_tab_total": 925.4,
-      "tips": 15.95,
+      "completed_count": 50,
+      "open_count": 13,
+      "open_tab_total": 318.0,
+      "tips": 213.15,
       "tax_collected": 0.0,
       "cash_total": 392.0,
       "card_total": 1317.15,
@@ -68,18 +68,18 @@
           "gross": 90.0
         },
         {
-          "name": "Bartons natural Vodka (Well)",
-          "variation": "Regular",
-          "category": "Vodka",
-          "qty": 18.0,
-          "gross": 108.0
-        },
-        {
           "name": "Sugar Cookie Nut",
           "variation": "Regular",
           "category": "Liquor",
           "qty": 18.0,
           "gross": 72.0
+        },
+        {
+          "name": "Bartons natural Vodka (Well)",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 18.0,
+          "gross": 108.0
         },
         {
           "name": "Busch Light",
@@ -110,6 +110,13 @@
           "gross": 28.0
         },
         {
+          "name": "Lone Star",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 6.0,
+          "gross": 24.0
+        },
+        {
           "name": "Old Style",
           "variation": "Regular",
           "category": "Canned Beer",
@@ -131,20 +138,6 @@
           "gross": 30.0
         },
         {
-          "name": "Lone Star",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 6.0,
-          "gross": 24.0
-        },
-        {
-          "name": "Hendricks",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 5.0,
-          "gross": 60.0
-        },
-        {
           "name": "Surfside Lemonade & Vodka",
           "variation": "Regular",
           "category": "Canned Drinks",
@@ -159,25 +152,11 @@
           "gross": 35.0
         },
         {
-          "name": "Modelo ESP bottle",
+          "name": "Hendricks",
           "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 4.0,
-          "gross": 20.0
-        },
-        {
-          "name": "Bota Box Pinot Grigio",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 4.0,
-          "gross": 20.0
-        },
-        {
-          "name": "Fresh Fruit",
-          "variation": "Regular",
-          "category": "Snacks",
-          "qty": 4.0,
-          "gross": 4.0
+          "category": "Liquor",
+          "qty": 5.0,
+          "gross": 60.0
         },
         {
           "name": "Kona Big Wave",
@@ -187,11 +166,25 @@
           "gross": 24.0
         },
         {
-          "name": "High Noon - Grapefruit",
+          "name": "White Claw - Peach",
           "variation": "Regular",
           "category": "Seltzers",
           "qty": 4.0,
-          "gross": 28.0
+          "gross": 24.0
+        },
+        {
+          "name": "Fresh Fruit",
+          "variation": "Regular",
+          "category": "Snacks",
+          "qty": 4.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Bota Box Pinot Grigio",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 4.0,
+          "gross": 20.0
         },
         {
           "name": "Benchmark Egg Nog",
@@ -201,11 +194,32 @@
           "gross": 20.0
         },
         {
-          "name": "White Claw - Peach",
+          "name": "High Noon - Grapefruit",
           "variation": "Regular",
           "category": "Seltzers",
           "qty": 4.0,
+          "gross": 28.0
+        },
+        {
+          "name": "Modelo ESP bottle",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 4.0,
+          "gross": 20.0
+        },
+        {
+          "name": "The Federalist Honest Red Blend",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 3.0,
           "gross": 24.0
+        },
+        {
+          "name": "Skyy",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 3.0,
+          "gross": 18.0
         },
         {
           "name": "Bacardi Light",
@@ -213,6 +227,27 @@
           "category": "Liquor",
           "qty": 3.0,
           "gross": 21.0
+        },
+        {
+          "name": "Cucumber Smash",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 3.0,
+          "gross": 30.0
+        },
+        {
+          "name": "Jackie O's Sea Foam",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 3.0,
+          "gross": 21.0
+        },
+        {
+          "name": "Chips",
+          "variation": "Regular",
+          "category": "Snacks",
+          "qty": 3.0,
+          "gross": 6.0
         },
         {
           "name": "Surfside Strawberry",
@@ -243,20 +278,6 @@
           "gross": 9.0
         },
         {
-          "name": "Jackie O's Sea Foam",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 3.0,
-          "gross": 21.0
-        },
-        {
-          "name": "Cucumber Smash",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 3.0,
-          "gross": 30.0
-        },
-        {
           "name": "Corona Extra Bottle",
           "variation": "Regular",
           "category": "Bottled Beer",
@@ -264,25 +285,32 @@
           "gross": 15.0
         },
         {
-          "name": "The Federalist Honest Red Blend",
+          "name": "Labatt Non-Alcoholic",
           "variation": "Regular",
-          "category": "Wine",
-          "qty": 3.0,
-          "gross": 24.0
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 8.0
         },
         {
-          "name": "Skyy",
+          "name": "Little Kings",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 2.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Premium Liquor",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 3.0,
-          "gross": 18.0
+          "qty": 2.0,
+          "gross": 8.0
         },
         {
-          "name": "Chips",
+          "name": "Echo Bay  Sauvignon Blanc",
           "variation": "Regular",
-          "category": "Snacks",
-          "qty": 3.0,
-          "gross": 6.0
+          "category": "Wine",
+          "qty": 2.0,
+          "gross": 16.0
         },
         {
           "name": "Paddle Paloma",
@@ -297,13 +325,6 @@
           "category": "Canned Drinks",
           "qty": 2.0,
           "gross": 12.0
-        },
-        {
-          "name": "Labatt Non-Alcoholic",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 2.0,
-          "gross": 8.0
         },
         {
           "name": "Soda",
@@ -327,25 +348,74 @@
           "gross": 18.0
         },
         {
-          "name": "Little Kings",
+          "name": "Bourbonade",
           "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 2.0,
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
           "gross": 4.0
         },
         {
-          "name": "Echo Bay  Sauvignon Blanc",
+          "name": "Narragansett Lager",
           "variation": "Regular",
-          "category": "Wine",
-          "qty": 2.0,
-          "gross": 16.0
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 5.0
         },
         {
-          "name": "Premium Liquor",
+          "name": "Bud Light Bottle",
           "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 8.0
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Superlyte Orange",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Corona Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Surfside Iced Tea + Lemonade",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Kirin Ichiban",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Schnitz Festbier",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Guinness Zero",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 6.0
         },
         {
           "name": "Estrella Damm",
@@ -404,39 +474,11 @@
           "gross": 6.0
         },
         {
-          "name": "Kirin Ichiban",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
           "name": "Red Bull",
           "variation": "Regular",
           "category": "Canned Drinks",
           "qty": 1.0,
           "gross": 3.0
-        },
-        {
-          "name": "Bourbonade",
-          "variation": "Regular",
-          "category": "Bourbon",
-          "qty": 1.0,
-          "gross": 14.0
-        },
-        {
-          "name": "Michelob Ultra Can",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Narragansett Lager",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 5.0
         },
         {
           "name": "Surfside Blueberry + Lemonade",
@@ -458,48 +500,6 @@
           "category": "Canned Beer",
           "qty": 1.0,
           "gross": 3.0
-        },
-        {
-          "name": "Bud Light Bottle",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Superlyte Orange",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Corona Light",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Surfside Iced Tea + Lemonade",
-          "variation": "Regular",
-          "category": "Canned Drinks",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Schnitz Festbier",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Guinness Zero",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 6.0
         }
       ],
       "custom_amount_items": [
@@ -728,9 +728,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 2267.95,
+    "net_sales": 2465.15,
     "transaction_count": 91,
-    "tips": 99.55,
-    "open_tab_total": 1320.4
+    "tips": 296.75,
+    "open_tab_total": 713.0
   }
 }
