@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-25T11:50:30Z",
-  "generated_at_et": "2026-12-25 06:50:30 EST",
+  "generated_at_utc": "2026-12-25T12:21:51Z",
+  "generated_at_et": "2026-12-25 07:21:51 EST",
   "business_day": "2026-12-25",
   "business_day_start_et": "2026-12-25 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-25T09:00:00Z",
-  "window_end_utc": "2026-12-25T11:50:30Z",
+  "window_end_utc": "2026-12-25T12:21:51Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,38 +27,73 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 52.9,
-      "tax_backout_base": 49.56,
-      "transaction_count": 1,
-      "completed_count": 1,
+      "net_sales": 146.9,
+      "tax_backout_base": 137.61,
+      "transaction_count": 3,
+      "completed_count": 3,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 6.9,
+      "tips": 23.9,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 52.9,
+      "card_total": 146.9,
       "discounts": [],
       "line_items": [
-        {
-          "name": "Coors Light Aluminum Bottle",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 4.0,
-          "gross": 20.0
-        },
         {
           "name": "Guinness",
           "variation": "Regular",
           "category": "Canned Beer",
+          "qty": 6.0,
+          "gross": 36.0
+        },
+        {
+          "name": "Coors Light Aluminum Bottle",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 6.0,
+          "gross": 30.0
+        },
+        {
+          "name": "Corona Extra Bottle",
+          "variation": "Regular",
+          "category": "Bottled Beer",
           "qty": 3.0,
-          "gross": 18.0
+          "gross": 15.0
+        },
+        {
+          "name": "High Noon - Grapefruit",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 3.0,
+          "gross": 21.0
         },
         {
           "name": "Old Style",
           "variation": "Regular",
           "category": "Canned Beer",
-          "qty": 2.0,
-          "gross": 8.0
+          "qty": 3.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Stroh\u2019s",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 3.0
+        },
+        {
+          "name": "Blatz",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 3.0
+        },
+        {
+          "name": "Hamm\u2019s",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 3.0
         }
       ],
       "custom_amount_items": []
@@ -66,26 +101,26 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 221.45,
-      "tax_backout_base": 207.45,
-      "transaction_count": 9,
-      "completed_count": 9,
+      "net_sales": 243.95,
+      "tax_backout_base": 228.52,
+      "transaction_count": 10,
+      "completed_count": 10,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 50.45,
+      "tips": 54.95,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 221.45,
+      "card_total": 243.95,
       "discounts": [
         {
           "name": "Volstead Wed Half-Price Top 5",
           "amount": 0.0,
-          "count": 8
+          "count": 9
         },
         {
           "name": "Summer Wednesday ",
           "amount": 0.0,
-          "count": 2
+          "count": 3
         }
       ],
       "line_items": [
@@ -100,15 +135,15 @@
           "name": "Sazerac",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
-          "qty": 3.0,
-          "gross": 36.0
+          "qty": 5.0,
+          "gross": 60.0
         },
         {
           "name": "French 75",
           "variation": "Regular",
           "category": "Gin",
-          "qty": 2.0,
-          "gross": 24.0
+          "qty": 3.0,
+          "gross": 36.0
         },
         {
           "name": "Whiskey Sour",
@@ -172,9 +207,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 274.35,
-    "transaction_count": 10,
-    "tips": 57.35,
+    "net_sales": 390.85,
+    "transaction_count": 13,
+    "tips": 78.85,
     "open_tab_total": 0.0
   }
 }
