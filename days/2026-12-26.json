@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-26T11:18:54Z",
-  "generated_at_et": "2026-12-26 06:18:54 EST",
+  "generated_at_utc": "2026-12-26T11:46:03Z",
+  "generated_at_et": "2026-12-26 06:46:03 EST",
   "business_day": "2026-12-26",
   "business_day_start_et": "2026-12-26 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-26T09:00:00Z",
-  "window_end_utc": "2026-12-26T11:18:54Z",
+  "window_end_utc": "2026-12-26T11:46:03Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -73,24 +73,45 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 98.9,
-      "tax_backout_base": 92.65,
-      "transaction_count": 3,
-      "completed_count": 3,
+      "net_sales": 209.3,
+      "tax_backout_base": 196.07,
+      "transaction_count": 4,
+      "completed_count": 4,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 18.9,
+      "tips": 37.3,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 98.9,
+      "card_total": 209.3,
       "discounts": [],
       "line_items": [
+        {
+          "name": "Paulaner",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 4.0,
+          "gross": 20.0
+        },
         {
           "name": "Negroni",
           "variation": "Regular",
           "category": "Gin",
+          "qty": 4.0,
+          "gross": 52.0
+        },
+        {
+          "name": "French 75",
+          "variation": "Regular",
+          "category": "Gin",
           "qty": 3.0,
-          "gross": 39.0
+          "gross": 36.0
+        },
+        {
+          "name": "Whiskey Sour",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 2.0,
+          "gross": 28.0
         },
         {
           "name": "Bulleit Rye",
@@ -107,13 +128,6 @@
           "gross": 12.0
         },
         {
-          "name": "Paulaner",
-          "variation": "Regular",
-          "category": "Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
           "name": "Kim Crawford Sauvignon Blanc",
           "variation": "Regular",
           "category": "Wine",
@@ -126,9 +140,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 146.9,
-    "transaction_count": 5,
-    "tips": 26.9,
+    "net_sales": 257.3,
+    "transaction_count": 6,
+    "tips": 45.3,
     "open_tab_total": 0.0
   }
 }
