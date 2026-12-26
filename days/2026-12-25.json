@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-25T12:21:51Z",
-  "generated_at_et": "2026-12-25 07:21:51 EST",
+  "generated_at_utc": "2026-12-26T00:03:15Z",
+  "generated_at_et": "2026-12-25 19:03:15 EST",
   "business_day": "2026-12-25",
   "business_day_start_et": "2026-12-25 04:00 EST",
   "is_final": false,
   "window_start_utc": "2026-12-25T09:00:00Z",
-  "window_end_utc": "2026-12-25T12:21:51Z",
+  "window_end_utc": "2026-12-26T00:03:15Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,18 +27,32 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 146.9,
-      "tax_backout_base": 137.61,
-      "transaction_count": 3,
-      "completed_count": 3,
-      "open_count": 0,
-      "open_tab_total": 0.0,
-      "tips": 23.9,
-      "tax_collected": 0.0,
-      "cash_total": 0.0,
-      "card_total": 146.9,
+      "net_sales": 546.94,
+      "tax_backout_base": 512.36,
+      "transaction_count": 22,
+      "completed_count": 14,
+      "open_count": 8,
+      "open_tab_total": 147.34,
+      "tips": 66.6,
+      "tax_collected": 0.34,
+      "cash_total": 15.0,
+      "card_total": 544.01,
       "discounts": [],
       "line_items": [
+        {
+          "name": "Bartons natural Vodka (Well)",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 15.0,
+          "gross": 90.0
+        },
+        {
+          "name": "Sugar Cookie Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 8.0,
+          "gross": 32.0
+        },
         {
           "name": "Guinness",
           "variation": "Regular",
@@ -52,6 +66,41 @@
           "category": "Canned Beer",
           "qty": 6.0,
           "gross": 30.0
+        },
+        {
+          "name": "Peppermint Patty Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 4.0,
+          "gross": 16.0
+        },
+        {
+          "name": "Juiced Mimosa",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 4.0,
+          "gross": 32.0
+        },
+        {
+          "name": "Hot Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 3.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Modelo ESP bottle",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 3.0,
+          "gross": 15.0
+        },
+        {
+          "name": "White Claw - Peach",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 3.0,
+          "gross": 18.0
         },
         {
           "name": "Corona Extra Bottle",
@@ -75,6 +124,55 @@
           "gross": 12.0
         },
         {
+          "name": "Cucumber Smash",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 3.0,
+          "gross": 30.0
+        },
+        {
+          "name": "Francesca Hazelnut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 3.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Hofbrau",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Surfside Lemonade & Vodka",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Maine Beer Company Lunch IPA",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Red Bull",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 1.0,
+          "gross": 3.0
+        },
+        {
+          "name": "Surfside Blueberry + Lemonade",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
           "name": "Stroh\u2019s",
           "variation": "Regular",
           "category": "Canned Beer",
@@ -94,6 +192,69 @@
           "category": "Canned Beer",
           "qty": 1.0,
           "gross": 3.0
+        },
+        {
+          "name": "Lamarca Prosecco",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 11.0
+        },
+        {
+          "name": "Coors Banquet",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Long Drink Pineapple",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Baithouse Ho Ho Christmas Ale",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Captain Morgan",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Espolon Reposado",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Superlyte Fruit Punch",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Espolon Blanco",
+          "variation": "Regular",
+          "category": "Tequila",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "44870 Sticker",
+          "variation": "Regular",
+          "category": "Sandtown Stuff",
+          "qty": 1.0,
+          "gross": 5.0
         }
       ],
       "custom_amount_items": []
@@ -101,26 +262,26 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 243.95,
-      "tax_backout_base": 228.52,
-      "transaction_count": 10,
-      "completed_count": 10,
+      "net_sales": 501.15,
+      "tax_backout_base": 469.46,
+      "transaction_count": 16,
+      "completed_count": 16,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 54.95,
+      "tips": 106.15,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 243.95,
+      "card_total": 501.15,
       "discounts": [
         {
           "name": "Volstead Wed Half-Price Top 5",
           "amount": 0.0,
-          "count": 9
+          "count": 13
         },
         {
           "name": "Summer Wednesday ",
           "amount": 0.0,
-          "count": 3
+          "count": 4
         }
       ],
       "line_items": [
@@ -128,15 +289,29 @@
           "name": "Old Fashioned",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
-          "qty": 7.0,
-          "gross": 84.0
+          "qty": 10.0,
+          "gross": 120.0
         },
         {
           "name": "Sazerac",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
-          "qty": 5.0,
-          "gross": 60.0
+          "qty": 7.0,
+          "gross": 84.0
+        },
+        {
+          "name": "Betty White Lady",
+          "variation": "Regular",
+          "category": "Gin",
+          "qty": 4.0,
+          "gross": 56.0
+        },
+        {
+          "name": "Rum Old Fashioned",
+          "variation": "Regular",
+          "category": "Specialty",
+          "qty": 3.0,
+          "gross": 42.0
         },
         {
           "name": "French 75",
@@ -146,11 +321,81 @@
           "gross": 36.0
         },
         {
+          "name": "Manhattan",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 2.0,
+          "gross": 26.0
+        },
+        {
           "name": "Whiskey Sour",
           "variation": "Regular",
           "category": "Bourbon - Whiskey",
           "qty": 2.0,
           "gross": 28.0
+        },
+        {
+          "name": "Wise Woman",
+          "variation": "Regular",
+          "category": "Aperitifs / Low ABV",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "French 76",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "GL Midwest IPA",
+          "variation": "Regular",
+          "category": "Beer - Craft Bottle",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Waldorf",
+          "variation": "Regular",
+          "category": "Scotch",
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
+          "name": "The Old San Juan",
+          "variation": "Regular",
+          "category": "Weekly Special",
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Stowe Away",
+          "variation": "Regular",
+          "category": "After Dinner",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Corazon Reposado",
+          "variation": "Regular",
+          "category": "Tequila",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "James Rose",
+          "variation": "Regular",
+          "category": "After Dinner",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Chic-A-Cherry Cola",
+          "variation": "Regular",
+          "category": "Modern Cocktails",
+          "qty": 1.0,
+          "gross": 14.0
         },
         {
           "name": "Lake Serpent",
@@ -174,13 +419,6 @@
           "gross": 13.0
         },
         {
-          "name": "Betty White Lady",
-          "variation": "Regular",
-          "category": "Gin",
-          "qty": 1.0,
-          "gross": 14.0
-        },
-        {
           "name": "Pain Killer",
           "variation": "Regular",
           "category": null,
@@ -193,13 +431,6 @@
           "category": "Mocktail / No ABV",
           "qty": 1.0,
           "gross": 10.0
-        },
-        {
-          "name": "Manhattan",
-          "variation": "Regular",
-          "category": "Bourbon - Whiskey",
-          "qty": 1.0,
-          "gross": 13.0
         }
       ],
       "custom_amount_items": []
@@ -207,9 +438,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 390.85,
-    "transaction_count": 13,
-    "tips": 78.85,
-    "open_tab_total": 0.0
+    "net_sales": 1048.09,
+    "transaction_count": 38,
+    "tips": 172.75,
+    "open_tab_total": 147.34
   }
 }
