@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-26T06:10:03Z",
-  "generated_at_et": "2026-12-26 01:10:03 EST",
+  "generated_at_utc": "2026-12-26T11:18:54Z",
+  "generated_at_et": "2026-12-26 06:18:54 EST",
   "business_day": "2026-12-25",
   "business_day_start_et": "2026-12-25 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-25T09:00:00Z",
-  "window_end_utc": "2026-12-26T06:10:03Z",
+  "window_end_utc": "2026-12-26T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 986.94,
-      "tax_backout_base": 924.53,
+      "net_sales": 1073.34,
+      "tax_backout_base": 1005.47,
       "transaction_count": 36,
-      "completed_count": 18,
-      "open_count": 18,
-      "open_tab_total": 340.34,
-      "tips": 66.6,
+      "completed_count": 32,
+      "open_count": 4,
+      "open_tab_total": 75.74,
+      "tips": 153.0,
       "tax_collected": 0.34,
       "cash_total": 262.0,
       "card_total": 822.91,
@@ -98,11 +98,11 @@
           "gross": 30.0
         },
         {
-          "name": "Juiced Mimosa",
+          "name": "Coors Banquet",
           "variation": "Regular",
-          "category": "Specialty Drinks",
+          "category": "Bottled Beer",
           "qty": 5.0,
-          "gross": 40.0
+          "gross": 20.0
         },
         {
           "name": "Baithouse Ho Ho Christmas Ale",
@@ -112,18 +112,11 @@
           "gross": 35.0
         },
         {
-          "name": "Coors Banquet",
+          "name": "Juiced Mimosa",
           "variation": "Regular",
-          "category": "Bottled Beer",
+          "category": "Specialty Drinks",
           "qty": 5.0,
-          "gross": 20.0
-        },
-        {
-          "name": "Michelob Ultra Can",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 4.0,
-          "gross": 16.0
+          "gross": 40.0
         },
         {
           "name": "Paddle Margarita",
@@ -131,6 +124,13 @@
           "category": "Specialty Drinks",
           "qty": 4.0,
           "gross": 40.0
+        },
+        {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 4.0,
+          "gross": 16.0
         },
         {
           "name": "Peppermint Patty Nut",
@@ -145,6 +145,20 @@
           "category": "Canned Beer",
           "qty": 4.0,
           "gross": 16.0
+        },
+        {
+          "name": "Francesca Hazelnut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 3.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Lamarca Prosecco",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 3.0,
+          "gross": 33.0
         },
         {
           "name": "Modelo ESP bottle",
@@ -182,18 +196,32 @@
           "gross": 12.0
         },
         {
-          "name": "Lamarca Prosecco",
+          "name": "Yes Way Ros\u00e9",
           "variation": "Regular",
           "category": "Wine",
-          "qty": 3.0,
-          "gross": 33.0
+          "qty": 2.0,
+          "gross": 16.0
         },
         {
-          "name": "Francesca Hazelnut",
+          "name": "Surfside Iced Tea + Lemonade",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Maine Beer Company Lunch IPA",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 2.0,
+          "gross": 18.0
+        },
+        {
+          "name": "Buffalo Trace",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 3.0,
-          "gross": 9.0
+          "qty": 2.0,
+          "gross": 24.0
         },
         {
           "name": "Orange Creamsicle",
@@ -231,13 +259,6 @@
           "gross": 12.0
         },
         {
-          "name": "Maine Beer Company Lunch IPA",
-          "variation": "Regular",
-          "category": "Beer",
-          "qty": 2.0,
-          "gross": 18.0
-        },
-        {
           "name": "Surfside Lemonade & Vodka",
           "variation": "Regular",
           "category": "Canned Drinks",
@@ -245,25 +266,81 @@
           "gross": 12.0
         },
         {
-          "name": "Surfside Iced Tea + Lemonade",
+          "name": "Montucky Cold Snack",
           "variation": "Regular",
-          "category": "Canned Drinks",
-          "qty": 2.0,
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Athletic Brewing Run Wild",
+          "variation": "Regular",
+          "category": null,
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Bota Box Pinot Grigio",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Myers Rum",
+          "variation": "Regular",
+          "category": "Rum",
+          "qty": 1.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Espolon Blanco",
+          "variation": "Regular",
+          "category": "Tequila",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Captain Morgan",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Paddle Paloma",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
           "gross": 12.0
         },
         {
-          "name": "Buffalo Trace",
+          "name": "Long Drink Pineapple",
           "variation": "Regular",
-          "category": "Liquor",
-          "qty": 2.0,
-          "gross": 24.0
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
         },
         {
-          "name": "Yes Way Ros\u00e9",
+          "name": "Long Drink Cranberry",
           "variation": "Regular",
-          "category": "Wine",
-          "qty": 2.0,
-          "gross": 16.0
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Little Kings",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 2.0
+        },
+        {
+          "name": "Malibu",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 6.0
         },
         {
           "name": "Agave L\u00edmon Shake Up",
@@ -343,76 +420,6 @@
           "gross": 3.0
         },
         {
-          "name": "Myers Rum",
-          "variation": "Regular",
-          "category": "Rum",
-          "qty": 1.0,
-          "gross": 8.0
-        },
-        {
-          "name": "Paddle Paloma",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 12.0
-        },
-        {
-          "name": "Malibu",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Little Kings",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 2.0
-        },
-        {
-          "name": "Athletic Brewing Run Wild",
-          "variation": "Regular",
-          "category": null,
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Bota Box Pinot Grigio",
-          "variation": "Regular",
-          "category": "Wine",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Montucky Cold Snack",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 4.0
-        },
-        {
-          "name": "Long Drink Pineapple",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Long Drink Cranberry",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Captain Morgan",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
           "name": "Espolon Reposado",
           "variation": "Regular",
           "category": "Liquor",
@@ -432,13 +439,6 @@
           "category": "Specials",
           "qty": 1.0,
           "gross": 10.0
-        },
-        {
-          "name": "Espolon Blanco",
-          "variation": "Regular",
-          "category": "Tequila",
-          "qty": 1.0,
-          "gross": 9.0
         },
         {
           "name": "44870 Sticker",
@@ -629,9 +629,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 1488.09,
+    "net_sales": 1574.49,
     "transaction_count": 52,
-    "tips": 172.75,
-    "open_tab_total": 340.34
+    "tips": 259.15,
+    "open_tab_total": 75.74
   }
 }

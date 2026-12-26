@@ -1,0 +1,134 @@
+{
+  "generated_at_utc": "2026-12-26T11:18:54Z",
+  "generated_at_et": "2026-12-26 06:18:54 EST",
+  "business_day": "2026-12-26",
+  "business_day_start_et": "2026-12-26 04:00 EST",
+  "is_final": false,
+  "window_start_utc": "2026-12-26T09:00:00Z",
+  "window_end_utc": "2026-12-26T11:18:54Z",
+  "bars": {
+    "tiques": {
+      "name": "Tique's",
+      "location_id": "L91FN4CPCADRA",
+      "net_sales": 0.0,
+      "tax_backout_base": 0.0,
+      "transaction_count": 0,
+      "completed_count": 0,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 0.0,
+      "tax_collected": 0.0,
+      "cash_total": 0.0,
+      "card_total": 0.0,
+      "discounts": [],
+      "line_items": [],
+      "custom_amount_items": []
+    },
+    "paddle": {
+      "name": "Paddle Bar",
+      "location_id": "RMSRRF4GTR3J5",
+      "net_sales": 48.0,
+      "tax_backout_base": 44.96,
+      "transaction_count": 2,
+      "completed_count": 2,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 8.0,
+      "tax_collected": 0.0,
+      "cash_total": 0.0,
+      "card_total": 48.0,
+      "discounts": [],
+      "line_items": [
+        {
+          "name": "Baithouse Ho Ho Christmas Ale",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 3.0,
+          "gross": 21.0
+        },
+        {
+          "name": "Michelob Ultra Can",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Big Nog Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 8.0
+        },
+        {
+          "name": "Hot Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 3.0
+        }
+      ],
+      "custom_amount_items": []
+    },
+    "volstead": {
+      "name": "Volstead",
+      "location_id": "G9XHMF97SD95W",
+      "net_sales": 98.9,
+      "tax_backout_base": 92.65,
+      "transaction_count": 3,
+      "completed_count": 3,
+      "open_count": 0,
+      "open_tab_total": 0.0,
+      "tips": 18.9,
+      "tax_collected": 0.0,
+      "cash_total": 0.0,
+      "card_total": 98.9,
+      "discounts": [],
+      "line_items": [
+        {
+          "name": "Negroni",
+          "variation": "Regular",
+          "category": "Gin",
+          "qty": 3.0,
+          "gross": 39.0
+        },
+        {
+          "name": "Bulleit Rye",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 10.0
+        },
+        {
+          "name": "Sazerac",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Paulaner",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Kim Crawford Sauvignon Blanc",
+          "variation": "Regular",
+          "category": "Wine",
+          "qty": 1.0,
+          "gross": 14.0
+        }
+      ],
+      "custom_amount_items": []
+    }
+  },
+  "errors": [],
+  "combined": {
+    "net_sales": 146.9,
+    "transaction_count": 5,
+    "tips": 26.9,
+    "open_tab_total": 0.0
+  }
+}
