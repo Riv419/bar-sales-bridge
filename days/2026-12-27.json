@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-28T06:54:12Z",
-  "generated_at_et": "2026-12-28 01:54:12 EST",
+  "generated_at_utc": "2026-12-28T13:43:52Z",
+  "generated_at_et": "2026-12-28 08:43:52 EST",
   "business_day": "2026-12-27",
   "business_day_start_et": "2026-12-27 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-27T09:00:00Z",
-  "window_end_utc": "2026-12-28T06:54:12Z",
+  "window_end_utc": "2026-12-28T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,13 +27,13 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 319.91,
-      "tax_backout_base": 299.68,
+      "net_sales": 363.46,
+      "tax_backout_base": 340.48,
       "transaction_count": 19,
-      "completed_count": 8,
-      "open_count": 11,
-      "open_tab_total": 195.6,
-      "tips": 11.57,
+      "completed_count": 17,
+      "open_count": 2,
+      "open_tab_total": 38.0,
+      "tips": 55.12,
       "tax_collected": 0.34,
       "cash_total": 37.0,
       "card_total": 329.26,
@@ -44,12 +44,12 @@
           "count": 1
         },
         {
-          "name": "Family",
+          "name": "Employee Discount",
           "amount": 0.0,
           "count": 1
         },
         {
-          "name": "Employee Discount",
+          "name": "Family",
           "amount": 0.0,
           "count": 1
         }
@@ -91,11 +91,18 @@
           "gross": 15.0
         },
         {
-          "name": "Bartons natural Vodka (Well)",
+          "name": "Superlyte Blue",
           "variation": "Regular",
-          "category": "Vodka",
+          "category": "Seltzers",
           "qty": 2.0,
           "gross": 12.0
+        },
+        {
+          "name": "Lone Star",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 2.0,
+          "gross": 8.0
         },
         {
           "name": "Espolon Reposado",
@@ -105,20 +112,6 @@
           "gross": 20.0
         },
         {
-          "name": "Cucumber Smash",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 2.0,
-          "gross": 20.0
-        },
-        {
-          "name": "Superlyte Blue",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 2.0,
-          "gross": 12.0
-        },
-        {
           "name": "Ketel One",
           "variation": "Regular",
           "category": "Liquor",
@@ -126,11 +119,88 @@
           "gross": 16.0
         },
         {
-          "name": "Lone Star",
+          "name": "Bartons natural Vodka (Well)",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 2.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Cucumber Smash",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 2.0,
+          "gross": 20.0
+        },
+        {
+          "name": "Carib Beer",
           "variation": "Regular",
           "category": "Bottled Beer",
-          "qty": 2.0,
-          "gross": 8.0
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Kirin Ichiban",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Makers Mark",
+          "variation": "Regular",
+          "category": "Bourbon",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Orange Creamsicle",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Lemon Shake Up",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Narragansett Lager",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Narragansett Fresh Catch",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 5.0
+        },
+        {
+          "name": "Superlyte Lemon Lime",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Chips",
+          "variation": "Regular",
+          "category": "Snacks",
+          "qty": 1.0,
+          "gross": 2.0
+        },
+        {
+          "name": "Titos",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 7.0
         },
         {
           "name": "Pabst Blue Ribbon",
@@ -182,62 +252,6 @@
           "gross": 5.0
         },
         {
-          "name": "Chips",
-          "variation": "Regular",
-          "category": "Snacks",
-          "qty": 1.0,
-          "gross": 2.0
-        },
-        {
-          "name": "Carib Beer",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Kirin Ichiban",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Superlyte Lemon Lime",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Makers Mark",
-          "variation": "Regular",
-          "category": "Bourbon",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Titos",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Orange Creamsicle",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 12.0
-        },
-        {
-          "name": "Lemon Shake Up",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 9.0
-        },
-        {
           "name": "Michelob Ultra Can",
           "variation": "Regular",
           "category": "Canned Beer",
@@ -250,20 +264,6 @@
           "category": "Specialty Drinks",
           "qty": 1.0,
           "gross": 8.0
-        },
-        {
-          "name": "Narragansett Lager",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "Narragansett Fresh Catch",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 5.0
         }
       ],
       "custom_amount_items": []
@@ -271,16 +271,16 @@
     "volstead": {
       "name": "Volstead",
       "location_id": "G9XHMF97SD95W",
-      "net_sales": 517.0,
-      "tax_backout_base": 484.31,
-      "transaction_count": 10,
-      "completed_count": 4,
+      "net_sales": 659.5,
+      "tax_backout_base": 617.8,
+      "transaction_count": 12,
+      "completed_count": 6,
       "open_count": 6,
       "open_tab_total": 428.0,
-      "tips": 0.0,
+      "tips": 28.5,
       "tax_collected": 0.0,
       "cash_total": 89.0,
-      "card_total": 523.45,
+      "card_total": 665.95,
       "discounts": [],
       "line_items": [
         {
@@ -298,6 +298,13 @@
           "gross": 91.0
         },
         {
+          "name": "Paulaner",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 6.0,
+          "gross": 30.0
+        },
+        {
           "name": "Pain Killer",
           "variation": "Regular",
           "category": null,
@@ -312,11 +319,11 @@
           "gross": 60.0
         },
         {
-          "name": "Paulaner",
+          "name": "Moscow Mule",
           "variation": "Regular",
-          "category": "Beer",
-          "qty": 4.0,
-          "gross": 20.0
+          "category": "Mules",
+          "qty": 3.0,
+          "gross": 30.0
         },
         {
           "name": "Weekly Special",
@@ -333,6 +340,20 @@
           "gross": 45.0
         },
         {
+          "name": "Woodford Reserve Double Oak",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 2.0,
+          "gross": 22.0
+        },
+        {
+          "name": "Hemingway Daiquiri",
+          "variation": "Regular",
+          "category": "Rum",
+          "qty": 2.0,
+          "gross": 24.0
+        },
+        {
           "name": "Simi Cabernet Sauvignon",
           "variation": "Regular",
           "category": "Wine",
@@ -347,6 +368,27 @@
           "gross": 28.0
         },
         {
+          "name": "Betty White Lady",
+          "variation": "Regular",
+          "category": "Gin",
+          "qty": 1.0,
+          "gross": 14.0
+        },
+        {
+          "name": "Basil Hayden's",
+          "variation": "Regular",
+          "category": "Bourbon - Whiskey",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "Greyhound",
+          "variation": "Regular",
+          "category": "Vodka",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
           "name": "Belvedere",
           "variation": "Regular",
           "category": "Vodka",
@@ -359,13 +401,6 @@
           "category": "Gin",
           "qty": 1.0,
           "gross": 14.0
-        },
-        {
-          "name": "Moscow Mule",
-          "variation": "Regular",
-          "category": "Mules",
-          "qty": 1.0,
-          "gross": 10.0
         }
       ],
       "custom_amount_items": []
@@ -373,9 +408,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 836.91,
-    "transaction_count": 29,
-    "tips": 11.57,
-    "open_tab_total": 623.6
+    "net_sales": 1022.96,
+    "transaction_count": 31,
+    "tips": 83.62,
+    "open_tab_total": 466.0
   }
 }
