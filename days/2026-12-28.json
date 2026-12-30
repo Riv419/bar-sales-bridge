@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-30T01:21:07Z",
-  "generated_at_et": "2026-12-29 20:21:07 EST",
+  "generated_at_utc": "2026-12-30T06:46:09Z",
+  "generated_at_et": "2026-12-30 01:46:09 EST",
   "business_day": "2026-12-28",
   "business_day_start_et": "2026-12-28 04:00 EST",
   "is_final": true,
@@ -27,21 +27,21 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 1075.9,
-      "tax_backout_base": 1007.87,
-      "transaction_count": 38,
+      "net_sales": 954.9,
+      "tax_backout_base": 894.52,
+      "transaction_count": 34,
       "completed_count": 34,
-      "open_count": 4,
-      "open_tab_total": 121.0,
+      "open_count": 0,
+      "open_tab_total": 0.0,
       "tips": 122.5,
       "tax_collected": 0.0,
       "cash_total": 248.0,
-      "card_total": 840.9,
+      "card_total": 706.9,
       "discounts": [
         {
           "name": "HH Auto $2 Off",
-          "amount": 8.0,
-          "count": 4
+          "amount": 6.0,
+          "count": 3
         },
         {
           "name": "Mug Club",
@@ -64,8 +64,8 @@
           "name": "Hot Nut",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 42.0,
-          "gross": 126.0
+          "qty": 37.0,
+          "gross": 111.0
         },
         {
           "name": "Sugar Cookie Nut",
@@ -75,18 +75,18 @@
           "gross": 28.0
         },
         {
-          "name": "Kirin Ichiban",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 7.0,
-          "gross": 42.0
-        },
-        {
           "name": "Maine Beer Wolfe's Neck IPA",
           "variation": "Regular",
           "category": "Beer",
           "qty": 6.0,
           "gross": 54.0
+        },
+        {
+          "name": "Kirin Ichiban",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 6.0,
+          "gross": 36.0
         },
         {
           "name": "Superlyte Lemon Lime",
@@ -103,13 +103,6 @@
           "gross": 16.0
         },
         {
-          "name": "Jackie O's Sea Foam",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 4.0,
-          "gross": 28.0
-        },
-        {
           "name": "Paddle Margarita",
           "variation": "Regular",
           "category": "Specialty Drinks",
@@ -122,13 +115,6 @@
           "category": "Canned Beer",
           "qty": 4.0,
           "gross": 20.0
-        },
-        {
-          "name": "Jameson",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 4.0,
-          "gross": 32.0
         },
         {
           "name": "Titos",
@@ -157,13 +143,6 @@
           "category": "Specialty Drinks",
           "qty": 3.0,
           "gross": 30.0
-        },
-        {
-          "name": "Big Nut",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 3.0,
-          "gross": 18.0
         },
         {
           "name": "Espolon Reposado",
@@ -208,20 +187,6 @@
           "gross": 21.0
         },
         {
-          "name": "Lemon Shake Up",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 3.0,
-          "gross": 27.0
-        },
-        {
-          "name": "Labatt Blue Light",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 3.0,
-          "gross": 12.0
-        },
-        {
           "name": "Surfside Strawberry",
           "variation": "Regular",
           "category": "Canned Drinks",
@@ -243,6 +208,13 @@
           "gross": 14.0
         },
         {
+          "name": "Jackie O's Sea Foam",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 14.0
+        },
+        {
           "name": "Lone Star",
           "variation": "Regular",
           "category": "Bottled Beer",
@@ -250,11 +222,11 @@
           "gross": 8.0
         },
         {
-          "name": "Premium Liquor",
+          "name": "Big Nut",
           "variation": "Regular",
-          "category": "Liquor",
+          "category": "Specialty Drinks",
           "qty": 2.0,
-          "gross": 8.0
+          "gross": 12.0
         },
         {
           "name": "Jackie O's White Apparition",
@@ -362,6 +334,13 @@
           "gross": 65.0
         },
         {
+          "name": "Premium Liquor",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
           "name": "Bacardi Black",
           "variation": "Regular",
           "category": "Liquor",
@@ -411,6 +390,13 @@
           "gross": 6.0
         },
         {
+          "name": "Jameson",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 8.0
+        },
+        {
           "name": "Miller High Life Mini",
           "variation": "Regular",
           "category": "Bottled Beer",
@@ -430,27 +416,6 @@
           "category": "Bottled Beer",
           "qty": 1.0,
           "gross": 6.0
-        },
-        {
-          "name": "Maine Beer Company Lunch IPA",
-          "variation": "Regular",
-          "category": "Beer",
-          "qty": 1.0,
-          "gross": 9.0
-        },
-        {
-          "name": "Narragansett Lager",
-          "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 1.0,
-          "gross": 5.0
-        },
-        {
-          "name": "44870 Sticker",
-          "variation": "Regular",
-          "category": "Sandtown Stuff",
-          "qty": 1.0,
-          "gross": 5.0
         }
       ],
       "custom_amount_items": []
@@ -748,9 +713,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 2666.05,
-    "transaction_count": 67,
+    "net_sales": 2545.05,
+    "transaction_count": 63,
     "tips": 342.65,
-    "open_tab_total": 286.0
+    "open_tab_total": 165.0
   }
 }
