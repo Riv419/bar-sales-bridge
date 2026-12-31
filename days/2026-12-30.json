@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-31T06:44:57Z",
-  "generated_at_et": "2026-12-31 01:44:57 EST",
+  "generated_at_utc": "2026-12-31T12:45:23Z",
+  "generated_at_et": "2026-12-31 07:45:23 EST",
   "business_day": "2026-12-30",
   "business_day_start_et": "2026-12-30 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2026-12-30T09:00:00Z",
-  "window_end_utc": "2026-12-31T06:44:57Z",
+  "window_end_utc": "2026-12-31T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,24 +27,24 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 769.0,
-      "tax_backout_base": 720.37,
+      "net_sales": 884.4,
+      "tax_backout_base": 828.48,
       "transaction_count": 33,
-      "completed_count": 11,
-      "open_count": 22,
-      "open_tab_total": 558.0,
-      "tips": 0.0,
+      "completed_count": 29,
+      "open_count": 4,
+      "open_tab_total": 117.0,
+      "tips": 115.4,
       "tax_collected": 0.0,
       "cash_total": 211.0,
       "card_total": 707.15,
       "discounts": [
         {
-          "name": "HH Auto $2 Off",
+          "name": "Mug Club",
           "amount": 2.0,
           "count": 1
         },
         {
-          "name": "Mug Club",
+          "name": "HH Auto $2 Off",
           "amount": 2.0,
           "count": 1
         }
@@ -65,9 +65,16 @@
           "gross": 91.0
         },
         {
-          "name": "Peppermint Patty Nut",
+          "name": "Espolon Reposado",
           "variation": "Regular",
           "category": "Liquor",
+          "qty": 7.0,
+          "gross": 70.0
+        },
+        {
+          "name": "Old Style",
+          "variation": "Regular",
+          "category": "Canned Beer",
           "qty": 7.0,
           "gross": 28.0
         },
@@ -79,16 +86,9 @@
           "gross": 42.0
         },
         {
-          "name": "Espolon Reposado",
+          "name": "Peppermint Patty Nut",
           "variation": "Regular",
           "category": "Liquor",
-          "qty": 7.0,
-          "gross": 70.0
-        },
-        {
-          "name": "Old Style",
-          "variation": "Regular",
-          "category": "Canned Beer",
           "qty": 7.0,
           "gross": 28.0
         },
@@ -128,6 +128,13 @@
           "gross": 16.0
         },
         {
+          "name": "Busch Light",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 4.0,
+          "gross": 12.0
+        },
+        {
           "name": "Big Nut",
           "variation": "Regular",
           "category": "Specialty Drinks",
@@ -135,11 +142,11 @@
           "gross": 24.0
         },
         {
-          "name": "Busch Light",
+          "name": "Grapefruit Squeeze",
           "variation": "Regular",
-          "category": "Canned Beer",
-          "qty": 4.0,
-          "gross": 12.0
+          "category": "Specialty Drinks",
+          "qty": 3.0,
+          "gross": 30.0
         },
         {
           "name": "Maine Beer Wolfe's Neck IPA",
@@ -163,11 +170,11 @@
           "gross": 15.0
         },
         {
-          "name": "Grapefruit Squeeze",
+          "name": "Surfside Lemonade & Vodka",
           "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 3.0,
-          "gross": 30.0
+          "category": "Canned Drinks",
+          "qty": 2.0,
+          "gross": 12.0
         },
         {
           "name": "Bota Box Pinot Grigio",
@@ -177,18 +184,18 @@
           "gross": 10.0
         },
         {
-          "name": "Surfside Lemonade & Vodka",
+          "name": "Paddle Margarita",
           "variation": "Regular",
-          "category": "Canned Drinks",
+          "category": "Specialty Drinks",
           "qty": 2.0,
-          "gross": 12.0
+          "gross": 20.0
         },
         {
-          "name": "Wente Morning Fog Chardonnay",
+          "name": "Lone Star",
           "variation": "Regular",
-          "category": "Wine",
+          "category": "Bottled Beer",
           "qty": 2.0,
-          "gross": 16.0
+          "gross": 8.0
         },
         {
           "name": "Sun Cruiser Classic Iced Tea",
@@ -205,11 +212,18 @@
           "gross": 12.0
         },
         {
-          "name": "Paddle Margarita",
+          "name": "Wente Morning Fog Chardonnay",
           "variation": "Regular",
-          "category": "Specialty Drinks",
+          "category": "Wine",
           "qty": 2.0,
-          "gross": 20.0
+          "gross": 16.0
+        },
+        {
+          "name": "Kirin Ichiban",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 12.0
         },
         {
           "name": "Captain Morgan",
@@ -226,18 +240,67 @@
           "gross": 12.0
         },
         {
-          "name": "Lone Star",
+          "name": "Long Drink Pineapple",
           "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 2.0,
-          "gross": 8.0
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
         },
         {
-          "name": "Kirin Ichiban",
+          "name": "Surfside Blueberry + Lemonade",
+          "variation": "Regular",
+          "category": "Canned Drinks",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Budweiser Bottle",
+          "variation": "Regular",
+          "category": "Bottled Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Long Drink Citrus",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Superlyte Blue",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "High Noon - Grapefruit",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "Buffalo Trace",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 12.0
+        },
+        {
+          "name": "High Noon - Mango",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
+          "name": "New Belgium Voodoo",
           "variation": "Regular",
           "category": "Draft Beer",
-          "qty": 2.0,
-          "gross": 12.0
+          "qty": 1.0,
+          "gross": 6.0
         },
         {
           "name": "Crown Royal Peach",
@@ -266,69 +329,6 @@
           "category": "Bottled Beer",
           "qty": 1.0,
           "gross": 5.0
-        },
-        {
-          "name": "New Belgium Voodoo",
-          "variation": "Regular",
-          "category": "Draft Beer",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Surfside Blueberry + Lemonade",
-          "variation": "Regular",
-          "category": "Canned Drinks",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "High Noon - Mango",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Superlyte Blue",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "High Noon - Grapefruit",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 7.0
-        },
-        {
-          "name": "Buffalo Trace",
-          "variation": "Regular",
-          "category": "Liquor",
-          "qty": 1.0,
-          "gross": 12.0
-        },
-        {
-          "name": "Long Drink Pineapple",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Long Drink Citrus",
-          "variation": "Regular",
-          "category": "Seltzers",
-          "qty": 1.0,
-          "gross": 6.0
-        },
-        {
-          "name": "Budweiser Bottle",
-          "variation": "Regular",
-          "category": "Bottled Beer",
-          "qty": 1.0,
-          "gross": 4.0
         }
       ],
       "custom_amount_items": []
@@ -582,9 +582,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 1720.4,
+    "net_sales": 1835.8,
     "transaction_count": 60,
-    "tips": 27.4,
-    "open_tab_total": 1181.0
+    "tips": 142.8,
+    "open_tab_total": 740.0
   }
 }
