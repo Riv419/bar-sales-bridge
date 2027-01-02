@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2027-01-02T11:48:09Z",
-  "generated_at_et": "2027-01-02 06:48:09 EST",
+  "generated_at_utc": "2027-01-02T12:23:08Z",
+  "generated_at_et": "2027-01-02 07:23:08 EST",
   "business_day": "2027-01-02",
   "business_day_start_et": "2027-01-02 04:00 EST",
   "is_final": false,
   "window_start_utc": "2027-01-02T09:00:00Z",
-  "window_end_utc": "2027-01-02T11:48:09Z",
+  "window_end_utc": "2027-01-02T12:23:08Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 600.53,
-      "tax_backout_base": 562.56,
-      "transaction_count": 22,
-      "completed_count": 22,
+      "net_sales": 629.91,
+      "tax_backout_base": 590.08,
+      "transaction_count": 24,
+      "completed_count": 24,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 82.53,
+      "tips": 87.41,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 600.53,
+      "card_total": 629.91,
       "discounts": [
         {
           "name": "HH Auto $2 Off",
@@ -46,7 +46,7 @@
         {
           "name": "NYE Half Off",
           "amount": 0.0,
-          "count": 14
+          "count": 16
         }
       ],
       "line_items": [
@@ -61,8 +61,8 @@
           "name": "Busch Light",
           "variation": "Regular",
           "category": "Canned Beer",
-          "qty": 8.0,
-          "gross": 24.0
+          "qty": 16.0,
+          "gross": 48.0
         },
         {
           "name": "Michelob Ultra Can",
@@ -156,6 +156,13 @@
           "gross": 18.0
         },
         {
+          "name": "Shiner Bock",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 2.0,
+          "gross": 10.0
+        },
+        {
           "name": "Lamarca Prosecco",
           "variation": "Regular",
           "category": "Wine",
@@ -224,6 +231,20 @@
           "category": "Specials",
           "qty": 2.0,
           "gross": 8.0
+        },
+        {
+          "name": "Maine Beer Company Lunch IPA",
+          "variation": "Regular",
+          "category": "Beer",
+          "qty": 1.0,
+          "gross": 9.0
+        },
+        {
+          "name": "Schnitz Festbier",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 1.0,
+          "gross": 6.0
         },
         {
           "name": "Mocktail",
@@ -452,9 +473,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 963.58,
-    "transaction_count": 31,
-    "tips": 146.58,
+    "net_sales": 992.96,
+    "transaction_count": 33,
+    "tips": 151.46,
     "open_tab_total": 0.0
   }
 }
