@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2027-01-02T06:42:42Z",
-  "generated_at_et": "2027-01-02 01:42:42 EST",
+  "generated_at_utc": "2027-01-02T11:48:09Z",
+  "generated_at_et": "2027-01-02 06:48:09 EST",
   "business_day": "2027-01-01",
   "business_day_start_et": "2027-01-01 04:00 EST",
-  "is_final": false,
+  "is_final": true,
   "window_start_utc": "2027-01-01T09:00:00Z",
-  "window_end_utc": "2027-01-02T06:42:42Z",
+  "window_end_utc": "2027-01-02T09:00:00Z",
   "bars": {
     "tiques": {
       "name": "Tique's",
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 183.55,
-      "tax_backout_base": 171.94,
-      "transaction_count": 6,
-      "completed_count": 6,
+      "net_sales": 362.75,
+      "tax_backout_base": 339.81,
+      "transaction_count": 11,
+      "completed_count": 11,
       "open_count": 0,
       "open_tab_total": 0.0,
-      "tips": 39.55,
+      "tips": 68.75,
       "tax_collected": 0.0,
       "cash_total": 0.0,
-      "card_total": 183.55,
+      "card_total": 362.75,
       "discounts": [
         {
           "name": "HH Auto $2 Off",
@@ -46,10 +46,24 @@
         {
           "name": "NYE Half Off",
           "amount": 0.0,
-          "count": 2
+          "count": 5
         }
       ],
       "line_items": [
+        {
+          "name": "Hot Nut",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 10.0,
+          "gross": 30.0
+        },
+        {
+          "name": "Paddle Margarita",
+          "variation": "Regular",
+          "category": "Specialty Drinks",
+          "qty": 9.0,
+          "gross": 90.0
+        },
         {
           "name": "Superlyte Lemon Lime",
           "variation": "Regular",
@@ -65,6 +79,13 @@
           "gross": 28.0
         },
         {
+          "name": "Superlyte Blue",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 3.0,
+          "gross": 18.0
+        },
+        {
           "name": "Maine Beer Wolfe's Neck IPA",
           "variation": "Regular",
           "category": "Beer",
@@ -77,6 +98,20 @@
           "category": "Canned Beer",
           "qty": 3.0,
           "gross": 9.0
+        },
+        {
+          "name": "Lemon Shake Up",
+          "variation": "Raspberry",
+          "category": "Specialty Drinks",
+          "qty": 2.0,
+          "gross": 20.0
+        },
+        {
+          "name": "Voodoo Ranger",
+          "variation": "Regular",
+          "category": "Draft Beer",
+          "qty": 2.0,
+          "gross": 12.0
         },
         {
           "name": "Captain Morgan",
@@ -100,25 +135,39 @@
           "gross": 10.0
         },
         {
+          "name": "Labatt Blue",
+          "variation": "Regular",
+          "category": "Canned Beer",
+          "qty": 1.0,
+          "gross": 4.0
+        },
+        {
+          "name": "Long Drink Cranberry",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "White Claw - Black Cherry",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 1.0,
+          "gross": 6.0
+        },
+        {
+          "name": "Bacardi Light",
+          "variation": "Regular",
+          "category": "Liquor",
+          "qty": 1.0,
+          "gross": 7.0
+        },
+        {
           "name": "High Noon - Pineapple",
           "variation": "Regular",
           "category": "Seltzers",
           "qty": 1.0,
           "gross": 7.0
-        },
-        {
-          "name": "Lemon Shake Up",
-          "variation": "Raspberry",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 10.0
-        },
-        {
-          "name": "Paddle Margarita",
-          "variation": "Regular",
-          "category": "Specialty Drinks",
-          "qty": 1.0,
-          "gross": 10.0
         },
         {
           "name": "Grapefruit Squeeze",
@@ -330,9 +379,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 930.65,
-    "transaction_count": 22,
-    "tips": 163.65,
+    "net_sales": 1109.85,
+    "transaction_count": 27,
+    "tips": 192.85,
     "open_tab_total": 0.0
   }
 }
