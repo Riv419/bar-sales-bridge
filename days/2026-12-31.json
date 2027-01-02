@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-02T01:13:08Z",
-  "generated_at_et": "2027-01-01 20:13:08 EST",
+  "generated_at_utc": "2027-01-02T06:42:42Z",
+  "generated_at_et": "2027-01-02 01:42:42 EST",
   "business_day": "2026-12-31",
   "business_day_start_et": "2026-12-31 04:00 EST",
   "is_final": true,
@@ -27,16 +27,16 @@
     "paddle": {
       "name": "Paddle Bar",
       "location_id": "RMSRRF4GTR3J5",
-      "net_sales": 6441.37,
-      "tax_backout_base": 6034.07,
-      "transaction_count": 326,
+      "net_sales": 6414.37,
+      "tax_backout_base": 6008.78,
+      "transaction_count": 324,
       "completed_count": 272,
-      "open_count": 54,
-      "open_tab_total": 1269.5,
+      "open_count": 52,
+      "open_tab_total": 1242.5,
       "tips": 909.36,
       "tax_collected": 0.0,
       "cash_total": 913.5,
-      "card_total": 5847.6,
+      "card_total": 5814.8,
       "discounts": [
         {
           "name": "Mug Club",
@@ -51,7 +51,7 @@
         {
           "name": "NYE Half Off",
           "amount": 0.0,
-          "count": 231
+          "count": 229
         }
       ],
       "line_items": [
@@ -203,13 +203,6 @@
           "gross": 60.0
         },
         {
-          "name": "Maine Beer Wolfe's Neck IPA",
-          "variation": "Regular",
-          "category": "Beer",
-          "qty": 10.0,
-          "gross": 90.0
-        },
-        {
           "name": "Surfside Ice Tea & Vodka",
           "variation": "Regular",
           "category": "Canned Drinks",
@@ -315,18 +308,11 @@
           "gross": 21.0
         },
         {
-          "name": "High Noon - Pineapple",
+          "name": "Maine Beer Wolfe's Neck IPA",
           "variation": "Regular",
-          "category": "Seltzers",
+          "category": "Beer",
           "qty": 7.0,
-          "gross": 49.0
-        },
-        {
-          "name": "Lemon Shake Up",
-          "variation": "Raspberry",
-          "category": "Specialty Drinks",
-          "qty": 7.0,
-          "gross": 70.0
+          "gross": 63.0
         },
         {
           "name": "Corona Extra Bottle",
@@ -369,6 +355,20 @@
           "category": "Draft Beer",
           "qty": 6.0,
           "gross": 36.0
+        },
+        {
+          "name": "High Noon - Pineapple",
+          "variation": "Regular",
+          "category": "Seltzers",
+          "qty": 6.0,
+          "gross": 42.0
+        },
+        {
+          "name": "Lemon Shake Up",
+          "variation": "Raspberry",
+          "category": "Specialty Drinks",
+          "qty": 6.0,
+          "gross": 60.0
         },
         {
           "name": "Narragansett Fresh Catch",
@@ -1184,9 +1184,9 @@
   },
   "errors": [],
   "combined": {
-    "net_sales": 7196.99,
-    "transaction_count": 351,
+    "net_sales": 7169.99,
+    "transaction_count": 349,
     "tips": 909.36,
-    "open_tab_total": 1909.12
+    "open_tab_total": 1882.12
   }
 }
